@@ -199,8 +199,11 @@ create_seed_if_missing() {
 }
 
 ensure_dev_defaults() {
-  defaults write "$DEV_DEFAULTS" selectedEngine qwen3
-  defaults write "$DEV_DEFAULTS" "plugin.com.typewhisper.qwen3.enabled" -bool true
+  # Only a first build picks an engine; a rebuild keeps the one chosen in the app.
+  if ! defaults read "$DEV_DEFAULTS" selectedEngine >/dev/null 2>&1; then
+    defaults write "$DEV_DEFAULTS" selectedEngine qwen3
+    defaults write "$DEV_DEFAULTS" "plugin.com.typewhisper.qwen3.enabled" -bool true
+  fi
 
   if ! defaults read "$DEV_DEFAULTS" "plugin.com.typewhisper.qwen3.selectedModel" >/dev/null 2>&1; then
     copy_default_if_dev_missing "plugin.com.typewhisper.qwen3.selectedModel"
