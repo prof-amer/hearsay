@@ -893,7 +893,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var startupActivitySubscriptions = Set<AnyCancellable>()
     private let finderTranscriptionService = FinderTranscriptionService()
     #if !APPSTORE
-    private lazy var updaterController = SPUStandardUpdaterController(startingUpdater: true, updaterDelegate: self, userDriverDelegate: nil)
+    /// Never started in this fork: the feed serves official TypeWhisper builds, which would replace it.
+    private lazy var updaterController = SPUStandardUpdaterController(startingUpdater: false, updaterDelegate: self, userDriverDelegate: nil)
 
     var updateChecker: UpdateChecker {
         .sparkle(updaterController.updater, coordinator: ServiceContainer.shared.managedUpdateCoordinator)
