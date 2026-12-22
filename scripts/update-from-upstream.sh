@@ -5,6 +5,7 @@
 #   scripts/update-from-upstream.sh --main     everything on upstream's main branch
 #   scripts/update-from-upstream.sh --check    only say whether there is something new
 #   scripts/update-from-upstream.sh --no-build merge and commit, without building or pushing
+#   scripts/update-from-upstream.sh --reviewed COMMIT  only if the update is exactly this commit
 #
 # The merge is committed and pushed only after the app was built, so a broken update
 # never reaches the fork's main branch.
@@ -18,18 +19,25 @@ icons="TypeWhisper/Resources/Assets.xcassets/AppIcon.appiconset"
 use_main=false
 check_only=false
 build=true
+reviewed=""
 
 log() { printf '[hearsay-update] %s\n' "$*"; }
 fail() { printf '[hearsay-update] error: %s\n' "$*" >&2; exit 1; }
 
-for argument in "$@"; do
-  case "$argument" in
+while (($#)); do
+  case "$1" in
     --main) use_main=true ;;
     --check) check_only=true ;;
     --no-build) build=false ;;
-    -h|--help) sed -n '2,10p' "scripts/$(basename "${BASH_SOURCE[0]}")" | sed 's/^# \{0,1\}//'; exit 0 ;;
-    *) fail "unknown option $argument" ;;
+    --reviewed)
+      reviewed="${2:-}"
+      [[ "$reviewed" =~ ^[0-9a-f]{40}$ ]] || fail "--reviewed needs a full 40-character commit ID"
+      shift
+      ;;
+    -h|--help) sed -n '2,11p' "scripts/$(basename "${BASH_SOURCE[0]}")" | sed 's/^# \{0,1\}//'; exit 0 ;;
+    *) fail "unknown option $1" ;;
   esac
+  shift
 done
 
 if $use_main; then
@@ -44,6 +52,10 @@ else
   git fetch --quiet --no-tags "$upstream_url" "refs/tags/$label"
 fi
 target="$(git rev-parse 'FETCH_HEAD^{commit}')"
+# A tag can be moved and a newer release can appear after a review.
+if [[ -n "$reviewed" && "$target" != "$reviewed" ]]; then
+  fail "$label is now $target, not the reviewed $reviewed; nothing was changed"
+fi
 
 if git merge-base --is-ancestor "$target" HEAD; then
   log "already up to date with $label"
