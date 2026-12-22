@@ -314,7 +314,7 @@ private struct MenuBarExtraLabel: View {
     @StateObject private var icon = MenuBarIconModel()
 
     private var title: String {
-        AppConstants.isDevelopment ? "TypeWhisper Dev" : "TypeWhisper"
+        ForkBranding.appName
     }
 
     private var isRecordingActive: Bool {
@@ -359,11 +359,10 @@ private struct ManagedWindowOpenerRegistrar: View {
 
 enum MenuBarLogoMarkImage {
     static let size = CGSize(width: 18, height: 18)
-    private static let relativeBarHeights: [CGFloat] = [0.5, 0.75, 1.0, 0.75, 0.5]
     private static let recordingBadgeInset: CGFloat = 0.5
     private static let recordingBadgeCornerRadius: CGFloat = 4
-    /// Space between the badge edge and the square that holds the bars.
-    private static let recordingBarInset: CGFloat = 2
+    /// Space between the badge edge and the area that holds the marks.
+    private static let recordingMarkInset: CGFloat = 2
 
     @MainActor private static let idleImage = image(isRecordingActive: false)
     @MainActor private static let recordingImage = image(isRecordingActive: true)
@@ -378,10 +377,10 @@ enum MenuBarLogoMarkImage {
         return increaseContrast ? increasedContrastRecordingImage : recordingImage
     }
 
-    /// Idle: the five logo bars as a template image. Recording: a filled red badge
-    /// with the bars in white, so the icon changes its shape and not only its color.
+    /// Idle: the two quotation marks as a template image. Recording: a filled red badge
+    /// with the marks in white, so the icon changes its shape and not only its color.
     static func image(isRecordingActive: Bool, increaseContrast: Bool = false) -> NSImage {
-        let image = NSImage(size: size, flipped: false) { rect in
+        let image = NSImage(size: size, flipped: true) { rect in
             NSGraphicsContext.current?.shouldAntialias = true
             if isRecordingActive {
                 let badge = recordingBadgeRect(in: rect)
@@ -392,10 +391,10 @@ enum MenuBarLogoMarkImage {
                     yRadius: recordingBadgeCornerRadius
                 ).fill()
                 NSColor.white.setFill()
-                fillBars(recordingBarRects(in: rect))
+                fill(recordingQuotePaths(in: rect))
             } else {
                 NSColor.black.setFill()
-                fillBars(barRects(in: rect))
+                fill(quotePaths(in: rect))
             }
             return true
         }
@@ -407,12 +406,12 @@ enum MenuBarLogoMarkImage {
         rect.insetBy(dx: recordingBadgeInset, dy: recordingBadgeInset)
     }
 
-    /// The logo bars in their usual proportions, scaled down to fit inside the badge.
-    static func recordingBarRects(in rect: CGRect) -> [CGRect] {
-        barRects(in: recordingBadgeRect(in: rect).insetBy(dx: recordingBarInset, dy: recordingBarInset))
+    /// The marks in their usual proportions, scaled down to fit inside the badge.
+    static func recordingQuotePaths(in rect: CGRect) -> [CGPath] {
+        quotePaths(in: recordingBadgeRect(in: rect).insetBy(dx: recordingMarkInset, dy: recordingMarkInset))
     }
 
-    /// System red. With Increase Contrast, a darker red raises the white bars from
+    /// System red. With Increase Contrast, a darker red raises the white marks from
     /// about 3.6:1 to 5.4:1. `systemRed` does not change with that setting.
     static func recordingBadgeColor(increaseContrast: Bool) -> NSColor {
         increaseContrast
@@ -420,37 +419,17 @@ enum MenuBarLogoMarkImage {
             : .systemRed
     }
 
-    private static func fillBars(_ rects: [CGRect]) {
-        for rect in rects {
-            NSBezierPath(
-                roundedRect: rect,
-                xRadius: rect.width / 2,
-                yRadius: rect.width / 2
-            ).fill()
+    private static func fill(_ paths: [CGPath]) {
+        for path in paths {
+            NSBezierPath(cgPath: path).fill()
         }
     }
 
-    static func barRects(in rect: CGRect) -> [CGRect] {
+    /// The marks centered in `rect`, with y growing downwards.
+    static func quotePaths(in rect: CGRect) -> [CGPath] {
         let side = min(rect.width, rect.height) * 0.875
-        let barWidth = side / 7
-        let spacing = barWidth / 2
-        let totalWidth = (barWidth * CGFloat(relativeBarHeights.count))
-            + (spacing * CGFloat(relativeBarHeights.count - 1))
-        var x = rect.midX - (totalWidth / 2)
-
-        return relativeBarHeights.map { relativeHeight in
-            let height = side * relativeHeight
-            defer {
-                x += barWidth + spacing
-            }
-
-            return CGRect(
-                x: x,
-                y: rect.midY - (height / 2),
-                width: barWidth,
-                height: height
-            )
-        }
+        let square = CGRect(x: rect.midX - side / 2, y: rect.midY - side / 2, width: side, height: side)
+        return [0, 1].map { HearsayMark.quotePath($0, in: square) }
     }
 }
 

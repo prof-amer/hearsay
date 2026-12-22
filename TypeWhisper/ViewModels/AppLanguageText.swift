@@ -12,6 +12,55 @@ func preferredAppLanguageCode() -> String {
     return Locale.current.language.languageCode?.identifier ?? "en"
 }
 
+/// The name this fork shows for itself. Text about something that still belongs to TypeWhisper
+/// keeps that name: its Premium plan and accounts, its other apps, its copyright.
+///
+/// `scripts/apply_fork_branding.py` reads this list and rebrands the string catalog by it; run
+/// the script again after merging upstream.
+enum ForkBranding {
+    static let appName = "Hearsay"
+    static let upstreamName = "TypeWhisper"
+
+    /// English text that contains one of these keeps the upstream name in every language.
+    static let keptPhrases = [
+        "TypeWhisper Premium",
+        "TypeWhisper account",
+        "TypeWhisper Contributors",
+        "TypeWhisper is open source",
+        "Support TypeWhisper",
+        "I use TypeWhisper",
+        "TypeWhisper key",
+        "TypeWhisper entitlement",
+        "New in TypeWhisper",
+        "update TypeWhisper",
+        "sent to TypeWhisper",
+        "TypeWhisper add-ons",
+        "TypeWhisper website",
+        "TypeWhisper plugins",
+        "TypeWhisper extension",
+        "TypeWhisper companion",
+        "TypeWhisper is now on iPhone",
+        "TypeWhisper in the App Store",
+        "TypeWhisper devices",
+        "TypeWhisper sync folder",
+        "TypeWhisper private iCloud",
+        "TypeWhisper settings backup",
+        "TypeWhisper runtime",
+        "older TypeWhisper line",
+        "reviewed TypeWhisper",
+        "Application Support",
+    ]
+
+    static func apply(to text: String, english: String) -> String {
+        guard text.contains(upstreamName),
+              !keptPhrases.contains(where: { english.range(of: $0, options: .caseInsensitive) != nil })
+        else { return text }
+        return text
+            .replacingOccurrences(of: "\(upstreamName) Dev", with: appName)
+            .replacingOccurrences(of: upstreamName, with: appName)
+    }
+}
+
 /// Returns the text for the app language. German comes from the call site. Japanese,
 /// Chinese, Spanish and Russian come from the call site when given, otherwise from the string
 /// catalog entry whose key is the English text. Text with interpolated values can't be
@@ -23,6 +72,27 @@ func localizedAppText(
     zh chinese: String? = nil,
     es spanish: String? = nil,
     ru russian: String? = nil
+) -> String {
+    ForkBranding.apply(
+        to: translatedAppText(
+            english,
+            de: german,
+            ja: japanese,
+            zh: chinese,
+            es: spanish,
+            ru: russian
+        ),
+        english: english
+    )
+}
+
+private func translatedAppText(
+    _ english: String,
+    de german: String,
+    ja japanese: String?,
+    zh chinese: String?,
+    es spanish: String?,
+    ru russian: String?
 ) -> String {
     let language = preferredAppLanguageCode()
     if language.hasPrefix("de") {

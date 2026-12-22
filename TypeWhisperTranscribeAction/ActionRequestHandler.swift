@@ -18,7 +18,7 @@ private final class LoadedFileURLs: @unchecked Sendable {
 }
 
 final class ActionRequestHandler: NSObject, NSExtensionRequestHandling {
-    private static let serviceName = "Transcribe with TypeWhisper"
+    private static let serviceName = "Transcribe with Hearsay"
 
     func beginRequest(with context: NSExtensionContext) {
         let inputItems = context.inputItems.compactMap { $0 as? NSExtensionItem }
@@ -57,7 +57,7 @@ final class ActionRequestHandler: NSObject, NSExtensionRequestHandling {
             let pasteboardURLs = urls.map { $0 as NSURL }
             guard pasteboard.writeObjects(pasteboardURLs),
                   NSPerformService(Self.serviceName, pasteboard) else {
-                self.cancel(context, message: "TypeWhisper could not receive the selected files.")
+                self.cancel(context, message: "Hearsay could not receive the selected files.")
                 return
             }
 

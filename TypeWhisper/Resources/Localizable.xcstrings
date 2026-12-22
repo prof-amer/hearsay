@@ -900,34 +900,40 @@
     },
     "This build of TypeWhisper can't reach iCloud Keychain, so API keys stay on this Mac." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This build of Hearsay can't reach iCloud Keychain, so API keys stay on this Mac."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эта сборка TypeWhisper не имеет доступа к Связке ключей iCloud, поэтому ключи API остаются на этом Mac."
+            "value" : "Эта сборка Hearsay не имеет доступа к Связке ключей iCloud, поэтому ключи API остаются на этом Mac."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieser TypeWhisper-Build erreicht den iCloud-Schlüsselbund nicht, daher bleiben die API-Schlüssel auf diesem Mac."
+            "value" : "Dieser Hearsay-Build erreicht den iCloud-Schlüsselbund nicht, daher bleiben die API-Schlüssel auf diesem Mac."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esta compilación de TypeWhisper no puede acceder al Llavero de iCloud, así que las claves API se quedan en este Mac."
+            "value" : "Esta compilación de Hearsay no puede acceder al Llavero de iCloud, así que las claves API se quedan en este Mac."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このTypeWhisperのビルドはiCloudキーチェーンにアクセスできないため、APIキーはこのMacに残ります。"
+            "value" : "このHearsayのビルドはiCloudキーチェーンにアクセスできないため、APIキーはこのMacに残ります。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此 TypeWhisper 版本无法访问 iCloud 钥匙串，因此 API 密钥会保留在这台 Mac 上。"
+            "value" : "此 Hearsay 版本无法访问 iCloud 钥匙串，因此 API 密钥会保留在这台 Mac 上。"
           }
         }
       }
@@ -1002,68 +1008,80 @@
     },
     "This build of TypeWhisper can't reach iCloud Keychain." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This build of Hearsay can't reach iCloud Keychain."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эта сборка TypeWhisper не имеет доступа к Связке ключей iCloud."
+            "value" : "Эта сборка Hearsay не имеет доступа к Связке ключей iCloud."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieser TypeWhisper-Build erreicht den iCloud-Schlüsselbund nicht."
+            "value" : "Dieser Hearsay-Build erreicht den iCloud-Schlüsselbund nicht."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esta compilación de TypeWhisper no puede acceder al Llavero de iCloud."
+            "value" : "Esta compilación de Hearsay no puede acceder al Llavero de iCloud."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このTypeWhisperのビルドはiCloudキーチェーンにアクセスできません。"
+            "value" : "このHearsayのビルドはiCloudキーチェーンにアクセスできません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此 TypeWhisper 版本无法访问 iCloud 钥匙串。"
+            "value" : "此 Hearsay 版本无法访问 iCloud 钥匙串。"
           }
         }
       }
     },
     "TypeWhisper couldn't save the API key in iCloud Keychain." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay couldn't save the API key in iCloud Keychain."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper не удалось сохранить ключ API в Связке ключей iCloud."
+            "value" : "Hearsay не удалось сохранить ключ API в Связке ключей iCloud."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper konnte den API-Schlüssel nicht im iCloud-Schlüsselbund speichern."
+            "value" : "Hearsay konnte den API-Schlüssel nicht im iCloud-Schlüsselbund speichern."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper no pudo guardar la clave API en el Llavero de iCloud."
+            "value" : "Hearsay no pudo guardar la clave API en el Llavero de iCloud."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperはAPIキーをiCloudキーチェーンに保存できませんでした。"
+            "value" : "HearsayはAPIキーをiCloudキーチェーンに保存できませんでした。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 无法将 API 密钥保存到 iCloud 钥匙串。"
+            "value" : "Hearsay 无法将 API 密钥保存到 iCloud 钥匙串。"
           }
         }
       }
@@ -1206,136 +1224,160 @@
     },
     "The shared TypeWhisper container is unavailable." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The shared Hearsay container is unavailable."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Общий контейнер TypeWhisper недоступен."
+            "value" : "Общий контейнер Hearsay недоступен."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der gemeinsame TypeWhisper-Container ist nicht verfügbar."
+            "value" : "Der gemeinsame Hearsay-Container ist nicht verfügbar."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El contenedor compartido de TypeWhisper no está disponible."
+            "value" : "El contenedor compartido de Hearsay no está disponible."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperの共有コンテナを利用できません。"
+            "value" : "Hearsayの共有コンテナを利用できません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 共享容器不可用。"
+            "value" : "Hearsay 共享容器不可用。"
           }
         }
       }
     },
     "This Mac is out of storage space, so TypeWhisper can't sync. Free up space and TypeWhisper tries again automatically." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This Mac is out of storage space, so Hearsay can't sync. Free up space and Hearsay tries again automatically."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На этом Mac закончилось свободное место, поэтому TypeWhisper не может выполнить синхронизацию. Освободите место, и TypeWhisper автоматически повторит попытку."
+            "value" : "На этом Mac закончилось свободное место, поэтому Hearsay не может выполнить синхронизацию. Освободите место, и Hearsay автоматически повторит попытку."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auf diesem Mac ist kein Speicherplatz mehr frei, daher kann TypeWhisper nicht synchronisieren. Gib Speicherplatz frei, dann versucht es TypeWhisper automatisch erneut."
+            "value" : "Auf diesem Mac ist kein Speicherplatz mehr frei, daher kann Hearsay nicht synchronisieren. Gib Speicherplatz frei, dann versucht es Hearsay automatisch erneut."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este Mac no tiene espacio de almacenamiento disponible, así que TypeWhisper no puede sincronizar. Libera espacio y TypeWhisper lo volverá a intentar automáticamente."
+            "value" : "Este Mac no tiene espacio de almacenamiento disponible, así que Hearsay no puede sincronizar. Libera espacio y Hearsay lo volverá a intentar automáticamente."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このMacのストレージ容量が不足しているため、TypeWhisperは同期できません。空き容量を確保すると、TypeWhisperが自動的に再試行します。"
+            "value" : "このMacのストレージ容量が不足しているため、Hearsayは同期できません。空き容量を確保すると、Hearsayが自動的に再試行します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这台 Mac 的储存空间不足，TypeWhisper 无法同步。请释放空间，TypeWhisper 会自动重试。"
+            "value" : "这台 Mac 的储存空间不足，Hearsay 无法同步。请释放空间，Hearsay 会自动重试。"
           }
         }
       }
     },
     "TypeWhisper pastes dictations into terminal apps and does not report “No text field detected” for them, because a terminal often shows pasted text only once the shell echoes it. Terminal, iTerm2, WezTerm, Warp, Ghostty, cmux and agterm are always included. Add another terminal if dictating into it ends with that message." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay pastes dictations into terminal apps and does not report “No text field detected” for them, because a terminal often shows pasted text only once the shell echoes it. Terminal, iTerm2, WezTerm, Warp, Ghostty, cmux and agterm are always included. Add another terminal if dictating into it ends with that message."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper вставляет продиктованный текст в терминалы без сообщения «Текстовое поле не обнаружено». Часто текст в терминале виден только после того, как его выведет командная оболочка. «Терминал», iTerm2, WezTerm, Warp, Ghostty, cmux и agterm всегда учитываются. Добавьте другой терминал, если видите это сообщение при диктовке в нём."
+            "value" : "Hearsay вставляет продиктованный текст в терминалы без сообщения «Текстовое поле не обнаружено». Часто текст в терминале виден только после того, как его выведет командная оболочка. «Терминал», iTerm2, WezTerm, Warp, Ghostty, cmux и agterm всегда учитываются. Добавьте другой терминал, если видите это сообщение при диктовке в нём."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper fügt Diktate in Terminal-Apps per Einsetzen ein und meldet dort nicht „Kein Textfeld erkannt“, weil ein Terminal eingesetzten Text oft erst zeigt, wenn die Shell ihn ausgibt. Terminal, iTerm2, WezTerm, Warp, Ghostty, cmux und agterm sind immer dabei. Füge ein anderes Terminal hinzu, wenn Diktate dort mit dieser Meldung enden."
+            "value" : "Hearsay fügt Diktate in Terminal-Apps per Einsetzen ein und meldet dort nicht „Kein Textfeld erkannt“, weil ein Terminal eingesetzten Text oft erst zeigt, wenn die Shell ihn ausgibt. Terminal, iTerm2, WezTerm, Warp, Ghostty, cmux und agterm sind immer dabei. Füge ein anderes Terminal hinzu, wenn Diktate dort mit dieser Meldung enden."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper pega los dictados en las apps de terminal y no muestra «No se detectó ningún campo de texto» en ellas, porque una terminal suele mostrar el texto pegado solo cuando el shell lo repite. Terminal, iTerm2, WezTerm, Warp, Ghostty, cmux y agterm siempre están incluidas. Añade otra terminal si al dictar en ella aparece ese mensaje."
+            "value" : "Hearsay pega los dictados en las apps de terminal y no muestra «No se detectó ningún campo de texto» en ellas, porque una terminal suele mostrar el texto pegado solo cuando el shell lo repite. Terminal, iTerm2, WezTerm, Warp, Ghostty, cmux y agterm siempre están incluidas. Añade otra terminal si al dictar en ella aparece ese mensaje."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper はターミナルアプリには音声入力をペーストで挿入し、「テキストフィールドが見つかりません」を表示しません。ターミナルはペーストしたテキストを、シェルがエコーしてから表示することが多いためです。Terminal、iTerm2、WezTerm、Warp、Ghostty、cmux、agterm は常に含まれます。ほかのターミナルで音声入力のたびにこのメッセージが出る場合は、ここに追加してください。"
+            "value" : "Hearsay はターミナルアプリには音声入力をペーストで挿入し、「テキストフィールドが見つかりません」を表示しません。ターミナルはペーストしたテキストを、シェルがエコーしてから表示することが多いためです。Terminal、iTerm2、WezTerm、Warp、Ghostty、cmux、agterm は常に含まれます。ほかのターミナルで音声入力のたびにこのメッセージが出る場合は、ここに追加してください。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 会把听写内容粘贴到终端应用中，并且不会对它们提示“未检测到文本字段”，因为终端通常要等 shell 回显后才显示粘贴的文本。Terminal、iTerm2、WezTerm、Warp、Ghostty、cmux 和 agterm 始终包含在内。如果在其他终端中听写后出现该提示，请将它添加到这里。"
+            "value" : "Hearsay 会把听写内容粘贴到终端应用中，并且不会对它们提示“未检测到文本字段”，因为终端通常要等 shell 回显后才显示粘贴的文本。Terminal、iTerm2、WezTerm、Warp、Ghostty、cmux 和 agterm 始终包含在内。如果在其他终端中听写后出现该提示，请将它添加到这里。"
           }
         }
       }
     },
     "Your iCloud storage is full. TypeWhisper keeps your changes on this Mac and uploads them once iCloud has space again." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your iCloud storage is full. Hearsay keeps your changes on this Mac and uploads them once iCloud has space again."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Хранилище iCloud заполнено. TypeWhisper сохраняет изменения на этом Mac и отправит их, когда в iCloud появится свободное место."
+            "value" : "Хранилище iCloud заполнено. Hearsay сохраняет изменения на этом Mac и отправит их, когда в iCloud появится свободное место."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein iCloud-Speicher ist voll. TypeWhisper behält deine Änderungen auf diesem Mac und lädt sie hoch, sobald in iCloud wieder Platz ist."
+            "value" : "Dein iCloud-Speicher ist voll. Hearsay behält deine Änderungen auf diesem Mac und lädt sie hoch, sobald in iCloud wieder Platz ist."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tu almacenamiento de iCloud está lleno. TypeWhisper conserva tus cambios en este Mac y los sube cuando vuelva a haber espacio en iCloud."
+            "value" : "Tu almacenamiento de iCloud está lleno. Hearsay conserva tus cambios en este Mac y los sube cuando vuelva a haber espacio en iCloud."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloudのストレージがいっぱいです。TypeWhisperは変更をこのMacに保持し、iCloudに空きができたらアップロードします。"
+            "value" : "iCloudのストレージがいっぱいです。Hearsayは変更をこのMacに保持し、iCloudに空きができたらアップロードします。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的 iCloud 储存空间已满。TypeWhisper 会将更改保留在这台 Mac 上，并在 iCloud 有可用空间后上传。"
+            "value" : "你的 iCloud 储存空间已满。Hearsay 会将更改保留在这台 Mac 上，并在 iCloud 有可用空间后上传。"
           }
         }
       }
@@ -4688,28 +4730,34 @@
     },
     "Your administrator provides the license. TypeWhisper activates it automatically without manual key entry." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your administrator provides the license. Hearsay activates it automatically without manual key entry."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Лицензию предоставляет ваш администратор. TypeWhisper активирует её автоматически, без ручного ввода ключа."
+            "value" : "Лицензию предоставляет ваш администратор. Hearsay активирует её автоматически, без ручного ввода ключа."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tu organización proporciona la licencia. TypeWhisper la activa automáticamente sin que tengas que introducir la clave."
+            "value" : "Tu organización proporciona la licencia. Hearsay la activa automáticamente sin que tengas que introducir la clave."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ライセンスは管理者が提供します。TypeWhisperはキーを手入力することなく自動的に有効化します。"
+            "value" : "ライセンスは管理者が提供します。Hearsayはキーを手入力することなく自動的に有効化します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "许可证由管理员提供。TypeWhisper 会自动激活，无需手动输入密钥。"
+            "value" : "许可证由管理员提供。Hearsay 会自动激活，无需手动输入密钥。"
           }
         }
       }
@@ -6063,34 +6111,40 @@
     },
     "macOS needs your approval in Login Items before TypeWhisper can start at login." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS needs your approval in Login Items before Hearsay can start at login."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Чтобы TypeWhisper мог открываться при входе, разрешите это в разделе «Объекты входа и расширения» в Системных настройках. В macOS 14 этот раздел называется «Объекты входа»."
+            "value" : "Чтобы Hearsay мог открываться при входе, разрешите это в разделе «Объекты входа и расширения» в Системных настройках. В macOS 14 этот раздел называется «Объекты входа»."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS braucht deine Freigabe unter „Anmeldeobjekte“, bevor TypeWhisper beim Anmelden starten kann."
+            "value" : "macOS braucht deine Freigabe unter „Anmeldeobjekte“, bevor Hearsay beim Anmelden starten kann."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS necesita tu aprobación en Ítems de inicio para que TypeWhisper pueda abrirse al iniciar sesión."
+            "value" : "macOS necesita tu aprobación en Ítems de inicio para que Hearsay pueda abrirse al iniciar sesión."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperをログイン時に起動するには、「ログイン項目」での承認が必要です。"
+            "value" : "Hearsayをログイン時に起動するには、「ログイン項目」での承認が必要です。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要在“登录项”中批准后，TypeWhisper 才能在登录时启动。"
+            "value" : "需要在“登录项”中批准后，Hearsay 才能在登录时启动。"
           }
         }
       }
@@ -6369,34 +6423,40 @@
     },
     "TypeWhisper checks again every 30 seconds and when it becomes active." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay checks again every 30 seconds and when it becomes active."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper повторяет проверку каждые 30 секунд и при переходе в активное состояние."
+            "value" : "Hearsay повторяет проверку каждые 30 секунд и при переходе в активное состояние."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper prüft alle 30 Sekunden erneut und sobald die App aktiv wird."
+            "value" : "Hearsay prüft alle 30 Sekunden erneut und sobald die App aktiv wird."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper vuelve a comprobarlo cada 30 segundos y cuando la app se activa."
+            "value" : "Hearsay vuelve a comprobarlo cada 30 segundos y cuando la app se activa."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperは30秒ごと、およびアクティブになったときに再確認します。"
+            "value" : "Hearsayは30秒ごと、およびアクティブになったときに再確認します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 每 30 秒以及在变为活动状态时会重新检查。"
+            "value" : "Hearsay 每 30 秒以及在变为活动状态时会重新检查。"
           }
         }
       }
@@ -6743,34 +6803,40 @@
     },
     "TypeWhisper %@ is available." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay %@ is available."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Доступен TypeWhisper %@."
+            "value" : "Доступен Hearsay %@."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper %@ ist verfügbar."
+            "value" : "Hearsay %@ ist verfügbar."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper %@ está disponible."
+            "value" : "Hearsay %@ está disponible."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper %@ が利用可能です。"
+            "value" : "Hearsay %@ が利用可能です。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper %@ 现已可用。"
+            "value" : "Hearsay %@ 现已可用。"
           }
         }
       }
@@ -10992,37 +11058,37 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Перетащите сюда аудио или видео. TypeWhisper расшифрует запись и покажет, кто что сказал."
+            "value" : "Перетащите сюда аудио или видео. Hearsay расшифрует запись и покажет, кто что сказал."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zieh Audio oder Video hierher. TypeWhisper transkribiert und zeigt, wer was gesagt hat."
+            "value" : "Zieh Audio oder Video hierher. Hearsay transkribiert und zeigt, wer was gesagt hat."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Drop audio or video here. TypeWhisper transcribes it and shows who said what."
+            "value" : "Drop audio or video here. Hearsay transcribes it and shows who said what."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suelta aquí audio o video. TypeWhisper lo transcribe y muestra quién dijo qué."
+            "value" : "Suelta aquí audio o video. Hearsay lo transcribe y muestra quién dijo qué."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "音声や動画をここにドロップすると、TypeWhisperが文字起こしして誰が何を話したかを表示します。"
+            "value" : "音声や動画をここにドロップすると、Hearsayが文字起こしして誰が何を話したかを表示します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将音频或视频拖到此处，TypeWhisper 会转录并显示谁说了什么。"
+            "value" : "将音频或视频拖到此处，Hearsay 会转录并显示谁说了什么。"
           }
         }
       }
@@ -11392,7 +11458,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "При обработке следующей записи TypeWhisper предложит имена людей, которых распознает по голосу."
+            "value" : "При обработке следующей записи Hearsay предложит имена людей, которых распознает по голосу."
           }
         },
         "de" : {
@@ -11872,25 +11938,25 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Узнавайте, кто что сказал в записях и файлах, и распознавайте людей по голосу с помощью TypeWhisper."
+            "value" : "Узнавайте, кто что сказал в записях и файлах, и распознавайте людей по голосу с помощью Hearsay."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sieh in Aufnahmen und Dateien, wer was gesagt hat, und lass TypeWhisper Personen an der Stimme erkennen."
+            "value" : "Sieh in Aufnahmen und Dateien, wer was gesagt hat, und lass Hearsay Personen an der Stimme erkennen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "See who said what in recordings and files, and let TypeWhisper recognize people by voice."
+            "value" : "See who said what in recordings and files, and let Hearsay recognize people by voice."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ve quién dijo qué en grabaciones y archivos, y deja que TypeWhisper reconozca a las personas por su voz."
+            "value" : "Ve quién dijo qué en grabaciones y archivos, y deja que Hearsay reconozca a las personas por su voz."
           }
         },
         "ja" : {
@@ -11902,7 +11968,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在录音和文件中查看谁说了什么，并让 TypeWhisper 通过声音识别人物。"
+            "value" : "在录音和文件中查看谁说了什么，并让 Hearsay 通过声音识别人物。"
           }
         }
       }
@@ -12432,37 +12498,37 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper сохранит профиль голоса на этом Mac. Убедитесь, что человек согласен. При создании профиля аудио не сохраняется. Профиль не синхронизируется."
+            "value" : "Hearsay сохранит профиль голоса на этом Mac. Убедитесь, что человек согласен. При создании профиля аудио не сохраняется. Профиль не синхронизируется."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper speichert ein Sprecherprofil auf diesem Mac. Hol dir vorher das Einverständnis der Person. Es wird kein Audio gespeichert, und das Profil wird nicht synchronisiert."
+            "value" : "Hearsay speichert ein Sprecherprofil auf diesem Mac. Hol dir vorher das Einverständnis der Person. Es wird kein Audio gespeichert, und das Profil wird nicht synchronisiert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper saves a voice profile on this Mac. Make sure the person agrees. No audio is saved, and the profile is not synced."
+            "value" : "Hearsay saves a voice profile on this Mac. Make sure the person agrees. No audio is saved, and the profile is not synced."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper guarda un perfil de voz en este Mac. Asegúrate de que la persona esté de acuerdo. No se guarda audio y el perfil no se sincroniza."
+            "value" : "Hearsay guarda un perfil de voz en este Mac. Asegúrate de que la persona esté de acuerdo. No se guarda audio y el perfil no se sincroniza."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperはこのMacに声のプロフィールを保存します。本人の同意を得てください。音声は保存されず、プロフィールは同期されません。"
+            "value" : "HearsayはこのMacに声のプロフィールを保存します。本人の同意を得てください。音声は保存されず、プロフィールは同期されません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 会在这台 Mac 上保存声音档案。请先征得对方同意。不会保存音频，档案也不会同步。"
+            "value" : "Hearsay 会在这台 Mac 上保存声音档案。请先征得对方同意。不会保存音频，档案也不会同步。"
           }
         }
       }
@@ -15432,7 +15498,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Модель занимает около 21 МБ. Она скачивается один раз. Если не скачать её заранее, TypeWhisper сделает это при первом определении говорящих."
+            "value" : "Модель занимает около 21 МБ. Она скачивается один раз. Если не скачать её заранее, Hearsay сделает это при первом определении говорящих."
           }
         },
         "de" : {
@@ -17745,34 +17811,40 @@
     },
     "Snippets containing TypeWhisper dynamic placeholders are excluded to preserve literal text.": {
       "localizations": {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snippets containing Hearsay dynamic placeholders are excluded to preserve literal text."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сниппеты с динамическими подстановками TypeWhisper не импортируются, чтобы избежать замены исходного текста."
+            "value" : "Сниппеты с динамическими подстановками Hearsay не импортируются, чтобы избежать замены исходного текста."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Snippets mit dynamischen TypeWhisper-Platzhaltern werden ausgelassen, damit sich der Text nicht ungewollt verändert."
+            "value": "Snippets mit dynamischen Hearsay-Platzhaltern werden ausgelassen, damit sich der Text nicht ungewollt verändert."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los fragmentos que contienen marcadores dinámicos de TypeWhisper se excluyen para conservar el texto literal."
+            "value": "Los fragmentos que contienen marcadores dinámicos de Hearsay se excluyen para conservar el texto literal."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "含有 TypeWhisper 动态占位符的文本片段将被排除，以保留原始文本含义。"
+            "value": "含有 Hearsay 动态占位符的文本片段将被排除，以保留原始文本含义。"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "元の文字列をそのまま保持するため、TypeWhisperの動的プレースホルダーを含むスニペットは取り込みません。"
+            "value" : "元の文字列をそのまま保持するため、Hearsayの動的プレースホルダーを含むスニペットは取り込みません。"
           }
         }
       }
@@ -18255,34 +18327,40 @@
     },
     "Choose the folder containing config.json, tokenizer files and weights. TypeWhisper keeps its own copy; your original files are not changed." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose the folder containing config.json, tokenizer files and weights. Hearsay keeps its own copy; your original files are not changed."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите папку с config.json, файлами токенизатора и весами. TypeWhisper сохраняет собственную копию; исходные файлы не изменяются."
+            "value" : "Выберите папку с config.json, файлами токенизатора и весами. Hearsay сохраняет собственную копию; исходные файлы не изменяются."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle den Ordner mit config.json, Tokenizer-Dateien und Gewichten. TypeWhisper erstellt eine eigene Kopie; deine Originaldateien bleiben unverändert."
+            "value" : "Wähle den Ordner mit config.json, Tokenizer-Dateien und Gewichten. Hearsay erstellt eine eigene Kopie; deine Originaldateien bleiben unverändert."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige la carpeta que contiene config.json, los archivos del tokenizador y los pesos. TypeWhisper guarda su propia copia; tus archivos originales no se modifican."
+            "value" : "Elige la carpeta que contiene config.json, los archivos del tokenizador y los pesos. Hearsay guarda su propia copia; tus archivos originales no se modifican."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "config.json、トークナイザー、重みを含むフォルダを選択してください。TypeWhisperはコピーを保存し、元のファイルは変更しません。"
+            "value" : "config.json、トークナイザー、重みを含むフォルダを選択してください。Hearsayはコピーを保存し、元のファイルは変更しません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择包含 config.json、分词器文件和权重的文件夹。TypeWhisper 会保存副本，不会修改原始文件。"
+            "value" : "选择包含 config.json、分词器文件和权重的文件夹。Hearsay 会保存副本，不会修改原始文件。"
           }
         }
       }
@@ -19071,28 +19149,34 @@
     },
     "Enter submission is unavailable. Check Accessibility access and restart TypeWhisper, or choose another Enter option." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter submission is unavailable. Check Accessibility access and restart Hearsay, or choose another Enter option."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправка по Enter недоступна. Проверьте разрешение в разделе «Универсальный доступ» и перезапустите TypeWhisper или выберите другое действие клавиши Enter."
+            "value" : "Отправка по Enter недоступна. Проверьте разрешение в разделе «Универсальный доступ» и перезапустите Hearsay или выберите другое действие клавиши Enter."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El envío con Intro no está disponible. Revisa el acceso de Accesibilidad y reinicia TypeWhisper, o elige otra opción de Intro."
+            "value" : "El envío con Intro no está disponible. Revisa el acceso de Accesibilidad y reinicia Hearsay, o elige otra opción de Intro."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enter キーで送信できません。アクセシビリティのアクセスを確認して TypeWhisper を再起動するか、別の Enter オプションを選択してください。"
+            "value" : "Enter キーで送信できません。アクセシビリティのアクセスを確認して Hearsay を再起動するか、別の Enter オプションを選択してください。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法使用 Enter 发送。请检查辅助功能权限并重启 TypeWhisper，或选择其他 Enter 选项。"
+            "value" : "无法使用 Enter 发送。请检查辅助功能权限并重启 Hearsay，或选择其他 Enter 选项。"
           }
         }
       }
@@ -22127,34 +22211,40 @@
     },
     "About TypeWhisper" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About Hearsay"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "О TypeWhisper"
+            "value" : "О Hearsay"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Über TypeWhisper"
+            "value" : "Über Hearsay"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de TypeWhisper"
+            "value" : "Acerca de Hearsay"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperについて"
+            "value" : "Hearsayについて"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "关于 TypeWhisper"
+            "value" : "关于 Hearsay"
           }
         }
       }
@@ -23274,34 +23364,40 @@
     },
     "Affects only TypeWhisper recordings and transcriptions, not your live meeting microphone." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affects only Hearsay recordings and transcriptions, not your live meeting microphone."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Влияет только на записи и расшифровки TypeWhisper, а не на микрофон во время встречи."
+            "value" : "Влияет только на записи и расшифровки Hearsay, а не на микрофон во время встречи."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Betrifft nur Aufnahmen und Transkriptionen von TypeWhisper, nicht dein Live-Mikrofon in Meetings."
+            "value" : "Betrifft nur Aufnahmen und Transkriptionen von Hearsay, nicht dein Live-Mikrofon in Meetings."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Solo afecta a las grabaciones y transcripciones de TypeWhisper, no a tu micrófono en vivo en las reuniones."
+            "value" : "Solo afecta a las grabaciones y transcripciones de Hearsay, no a tu micrófono en vivo en las reuniones."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper の録音および文字起こしのみに適用され、会議中のライブマイクには適用されません。"
+            "value" : "Hearsay の録音および文字起こしのみに適用され、会議中のライブマイクには適用されません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "仅影响 TypeWhisper 的录音和转录，不会影响你会议中正在使用的实时麦克风。"
+            "value" : "仅影响 Hearsay 的录音和转录，不会影响你会议中正在使用的实时麦克风。"
           }
         }
       }
@@ -25472,34 +25568,40 @@
     },
     "Recovery recordings are stored only on this Mac. Immediately prevents TypeWhisper from creating local recovery audio files. History audio is controlled separately, and cloud engines may still receive audio for transcription." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recovery recordings are stored only on this Mac. Immediately prevents Hearsay from creating local recovery audio files. History audio is controlled separately, and cloud engines may still receive audio for transcription."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Резервные записи хранятся только на этом Mac. Режим «Сразу» запрещает TypeWhisper создавать локальные аудиофайлы восстановления. Хранение аудио в истории настраивается отдельно, а облачные движки по-прежнему могут получать аудио для распознавания."
+            "value" : "Резервные записи хранятся только на этом Mac. Режим «Сразу» запрещает Hearsay создавать локальные аудиофайлы восстановления. Хранение аудио в истории настраивается отдельно, а облачные движки по-прежнему могут получать аудио для распознавания."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wiederherstellungsaufnahmen werden nur auf diesem Mac gespeichert. „Sofort“ verhindert, dass TypeWhisper lokale Wiederherstellungs-Audiodateien erstellt. Verlaufs-Audio wird separat gesteuert und Cloud-Engines können weiterhin Audio zur Transkription erhalten."
+            "value" : "Wiederherstellungsaufnahmen werden nur auf diesem Mac gespeichert. „Sofort“ verhindert, dass Hearsay lokale Wiederherstellungs-Audiodateien erstellt. Verlaufs-Audio wird separat gesteuert und Cloud-Engines können weiterhin Audio zur Transkription erhalten."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las grabaciones de recuperación solo se guardan en este Mac. “Inmediatamente” impide que TypeWhisper cree archivos de audio de recuperación locales. El audio del historial se controla por separado, y los motores en la nube pueden seguir recibiendo audio para la transcripción."
+            "value" : "Las grabaciones de recuperación solo se guardan en este Mac. “Inmediatamente” impide que Hearsay cree archivos de audio de recuperación locales. El audio del historial se controla por separado, y los motores en la nube pueden seguir recibiendo audio para la transcripción."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "復元用録音はこのMacにのみ保存されます。「すぐに」を選ぶと、TypeWhisperはローカルの復元用音声ファイルを作成しません。履歴の音声保存は別に管理され、クラウドエンジンは文字起こしのために音声を受信する場合があります。"
+            "value" : "復元用録音はこのMacにのみ保存されます。「すぐに」を選ぶと、Hearsayはローカルの復元用音声ファイルを作成しません。履歴の音声保存は別に管理され、クラウドエンジンは文字起こしのために音声を受信する場合があります。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "恢复录音仅存储在这台 Mac 上。选择“立即”后，TypeWhisper 不会创建本地恢复音频文件。历史记录中的音频由单独的设置控制，云端引擎仍可能接收音频以进行转录。"
+            "value" : "恢复录音仅存储在这台 Mac 上。选择“立即”后，Hearsay 不会创建本地恢复音频文件。历史记录中的音频由单独的设置控制，云端引擎仍可能接收音频以进行转录。"
           }
         }
       }
@@ -27515,34 +27617,40 @@
     },
     "Choose a cloud-synced folder for TypeWhisper." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a cloud-synced folder for Hearsay."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите синхронизируемую с облаком папку для TypeWhisper."
+            "value" : "Выберите синхронизируемую с облаком папку для Hearsay."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle einen Cloud-synchronisierten Ordner für TypeWhisper."
+            "value" : "Wähle einen Cloud-synchronisierten Ordner für Hearsay."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige una carpeta sincronizada en la nube para TypeWhisper."
+            "value" : "Elige una carpeta sincronizada en la nube para Hearsay."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper用のクラウド同期フォルダを選択してください。"
+            "value" : "Hearsay用のクラウド同期フォルダを選択してください。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "为 TypeWhisper 选择一个云同步文件夹。"
+            "value" : "为 Hearsay 选择一个云同步文件夹。"
           }
         }
       }
@@ -31264,28 +31372,34 @@
     },
     "Create and manage the workflows TypeWhisper should actively run." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create and manage the workflows Hearsay should actively run."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Создавайте сценарии, которые TypeWhisper должен выполнять, и управляйте ими."
+            "value" : "Создавайте сценарии, которые Hearsay должен выполнять, и управляйте ими."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Crea y gestiona los flujos de trabajo que TypeWhisper debe ejecutar activamente."
+            "value" : "Crea y gestiona los flujos de trabajo que Hearsay debe ejecutar activamente."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperがアクティブに実行するワークフローを作成および管理します。"
+            "value" : "Hearsayがアクティブに実行するワークフローを作成および管理します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "创建和管理由 TypeWhisper 主动运行的工作流。"
+            "value" : "创建和管理由 Hearsay 主动运行的工作流。"
           }
         }
       }
@@ -36844,7 +36958,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Когда вы перестаёте говорить на заданное время, диктовка в режиме переключателя завершается. TypeWhisper распознаёт речь и вставляет текст как обычно. Перед остановкой индикатор показывает обратный отсчёт. Чтобы продолжить запись, возобновите диктовку. Запись не остановится, пока вы не начнёте говорить хотя бы один раз. Настройка не действует, пока вы удерживаете сочетание клавиш в обычном режиме удержания или гибридном режиме."
+            "value" : "Когда вы перестаёте говорить на заданное время, диктовка в режиме переключателя завершается. Hearsay распознаёт речь и вставляет текст как обычно. Перед остановкой индикатор показывает обратный отсчёт. Чтобы продолжить запись, возобновите диктовку. Запись не остановится, пока вы не начнёте говорить хотя бы один раз. Настройка не действует, пока вы удерживаете сочетание клавиш в обычном режиме удержания или гибридном режиме."
           }
         },
         "de" : {
@@ -39641,7 +39755,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper распознаёт произнесённую инструкцию, например «напиши это как дружелюбное письмо», убирает её из расшифровки и применяет к продиктованному тексту."
+            "value" : "Hearsay распознаёт произнесённую инструкцию, например «напиши это как дружелюбное письмо», убирает её из расшифровки и применяет к продиктованному тексту."
           }
         },
         "es" : {
@@ -43473,7 +43587,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper извлекает сведения из подходящих расшифровок, если текст достаточно длинный и с предыдущего запуска прошло достаточно времени."
+            "value" : "Hearsay извлекает сведения из подходящих расшифровок, если текст достаточно длинный и с предыдущего запуска прошло достаточно времени."
           }
         },
         "de" : {
@@ -46470,34 +46584,40 @@
     "The microphone sent only silence. Check that it is not muted and TypeWhisper has microphone access." : {
       "comment" : "Feedback shown when a dictation contained only digital silence.",
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone sent only silence. Check that it is not muted and Hearsay has microphone access."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "С микрофона не поступает звук. Проверьте, включён ли он и есть ли у TypeWhisper доступ к микрофону."
+            "value" : "С микрофона не поступает звук. Проверьте, включён ли он и есть ли у Hearsay доступ к микрофону."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das Mikrofon hat nur Stille geliefert. Prüfe, ob es stummgeschaltet ist und TypeWhisper Mikrofonzugriff hat."
+            "value" : "Das Mikrofon hat nur Stille geliefert. Prüfe, ob es stummgeschaltet ist und Hearsay Mikrofonzugriff hat."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El micrófono solo envió silencio. Comprueba que no esté silenciado y que TypeWhisper tenga acceso al micrófono."
+            "value" : "El micrófono solo envió silencio. Comprueba que no esté silenciado y que Hearsay tenga acceso al micrófono."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "マイクから無音しか届きませんでした。ミュートされていないか、TypeWhisperにマイクへのアクセスが許可されているか確認してください。"
+            "value" : "マイクから無音しか届きませんでした。ミュートされていないか、Hearsayにマイクへのアクセスが許可されているか確認してください。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "麦克风只传来了静音。请检查麦克风是否被静音，以及 TypeWhisper 是否有麦克风访问权限。"
+            "value" : "麦克风只传来了静音。请检查麦克风是否被静音，以及 Hearsay 是否有麦克风访问权限。"
           }
         }
       }
@@ -53416,37 +53536,37 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper завершился до окончания распознавания."
+            "value" : "Hearsay завершился до окончания распознавания."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper wurde beendet, bevor das Transkript fertig war."
+            "value" : "Hearsay wurde beendet, bevor das Transkript fertig war."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper quit before the transcript was finished."
+            "value" : "Hearsay quit before the transcript was finished."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper se cerró antes de que la transcripción estuviera lista."
+            "value" : "Hearsay se cerró antes de que la transcripción estuviera lista."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "文字起こしが完了する前に TypeWhisper が終了しました。"
+            "value" : "文字起こしが完了する前に Hearsay が終了しました。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "转录完成前 TypeWhisper 已退出。"
+            "value" : "转录完成前 Hearsay 已退出。"
           }
         }
       }
@@ -53856,37 +53976,37 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В списке по-прежнему видны записи из этих папок. Если убрать папку из списка, TypeWhisper скроет её записи, а файлы останутся на диске."
+            "value" : "В списке по-прежнему видны записи из этих папок. Если убрать папку из списка, Hearsay скроет её записи, а файлы останутся на диске."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aufnahmen in diesen Ordnern werden weiter angezeigt. Entfernst du hier einen Ordner, blendet TypeWhisper nur seine Aufnahmen aus; die Dateien bleiben erhalten."
+            "value" : "Aufnahmen in diesen Ordnern werden weiter angezeigt. Entfernst du hier einen Ordner, blendet Hearsay nur seine Aufnahmen aus; die Dateien bleiben erhalten."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Recordings in these folders are still listed. Removing a folder here only hides its recordings in TypeWhisper; the files stay."
+            "value" : "Recordings in these folders are still listed. Removing a folder here only hides its recordings in Hearsay; the files stay."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las grabaciones de estas carpetas se siguen mostrando. Quitar una carpeta aquí solo oculta sus grabaciones en TypeWhisper; los archivos se conservan."
+            "value" : "Las grabaciones de estas carpetas se siguen mostrando. Quitar una carpeta aquí solo oculta sus grabaciones en Hearsay; los archivos se conservan."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "これらのフォルダの録音は引き続き表示されます。ここでフォルダを削除しても、TypeWhisperで録音が非表示になるだけで、ファイルは残ります。"
+            "value" : "これらのフォルダの録音は引き続き表示されます。ここでフォルダを削除しても、Hearsayで録音が非表示になるだけで、ファイルは残ります。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这些文件夹中的录音仍会显示。在此移除文件夹只会在 TypeWhisper 中隐藏其录音，文件仍会保留。"
+            "value" : "这些文件夹中的录音仍会显示。在此移除文件夹只会在 Hearsay 中隐藏其录音，文件仍会保留。"
           }
         }
       }
@@ -54056,37 +54176,37 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper не может сохранять записи в «%@». Выберите папку, доступную для записи."
+            "value" : "Hearsay не может сохранять записи в «%@». Выберите папку, доступную для записи."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper kann keine Aufnahmen in „%@“ speichern. Wähle einen Ordner, in den du schreiben kannst."
+            "value" : "Hearsay kann keine Aufnahmen in „%@“ speichern. Wähle einen Ordner, in den du schreiben kannst."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper can't save recordings to “%@”. Choose a folder you can write to."
+            "value" : "Hearsay can't save recordings to “%@”. Choose a folder you can write to."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper no puede guardar grabaciones en “%@”. Elige una carpeta en la que puedas escribir."
+            "value" : "Hearsay no puede guardar grabaciones en “%@”. Elige una carpeta en la que puedas escribir."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperは「%@」に録音を保存できません。書き込み可能なフォルダを選択してください。"
+            "value" : "Hearsayは「%@」に録音を保存できません。書き込み可能なフォルダを選択してください。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 无法将录音保存到“%@”。请选择一个可写入的文件夹。"
+            "value" : "Hearsay 无法将录音保存到“%@”。请选择一个可写入的文件夹。"
           }
         }
       }
@@ -54096,7 +54216,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "«%@» — отслеживаемая папка. TypeWhisper повторно распознает новые записи из неё и может удалить их. Выберите другую папку."
+            "value" : "«%@» — отслеживаемая папка. Hearsay повторно распознает новые записи из неё и может удалить их. Выберите другую папку."
           }
         },
         "de" : {
@@ -57270,34 +57390,40 @@
     },
     "Requires the API server to be running. The CLI tool connects to TypeWhisper's API for fast transcription without model cold starts." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Requires the API server to be running. The CLI tool connects to Hearsay's API for fast transcription without model cold starts."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Запустите сервер API, чтобы инструмент командной строки мог распознавать речь через TypeWhisper без загрузки модели при каждом запуске."
+            "value" : "Запустите сервер API, чтобы инструмент командной строки мог распознавать речь через Hearsay без загрузки модели при каждом запуске."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erfordert einen laufenden API-Server. Das CLI-Tool verbindet sich mit TypeWhispers API für schnelle Transkription ohne Modell-Kaltstart."
+            "value" : "Erfordert einen laufenden API-Server. Das CLI-Tool verbindet sich mit Hearsays API für schnelle Transkription ohne Modell-Kaltstart."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Requiere que el servidor API esté en ejecución. La herramienta CLI se conecta a la API de TypeWhisper para transcribir rápido sin arranques en frío del modelo."
+            "value" : "Requiere que el servidor API esté en ejecución. La herramienta CLI se conecta a la API de Hearsay para transcribir rápido sin arranques en frío del modelo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "稼働中のAPIサーバーが必要です。CLIツールはTypeWhispers APIに接続し、モデルのウォームアップなしで高速な文字起こしを実行します。"
+            "value" : "稼働中のAPIサーバーが必要です。CLIツールはHearsays APIに接続し、モデルのウォームアップなしで高速な文字起こしを実行します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要先运行 API 服务器。CLI 工具通过 TypeWhisper API 进行快速转录，避免模型冷启动。"
+            "value" : "需要先运行 API 服务器。CLI 工具通过 Hearsay API 进行快速转录，避免模型冷启动。"
           }
         }
       }
@@ -57406,102 +57532,120 @@
     },
     "Restart TypeWhisper Now?" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart Hearsay Now?"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper jetzt neu starten?"
+            "value" : "Hearsay jetzt neu starten?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Reiniciar TypeWhisper ahora?"
+            "value" : "¿Reiniciar Hearsay ahora?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperを今すぐ再起動しますか？"
+            "value" : "Hearsayを今すぐ再起動しますか？"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Перезапустить TypeWhisper сейчас?"
+            "value" : "Перезапустить Hearsay сейчас?"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "立即重新启动 TypeWhisper？"
+            "value" : "立即重新启动 Hearsay？"
           }
         }
       }
     },
     "Restarts TypeWhisper to finish all plugin updates." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restarts Hearsay to finish all plugin updates."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Startet TypeWhisper neu, um alle Plugin-Updates abzuschließen."
+            "value" : "Startet Hearsay neu, um alle Plugin-Updates abzuschließen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reinicia TypeWhisper para terminar todas las actualizaciones de plugins."
+            "value" : "Reinicia Hearsay para terminar todas las actualizaciones de plugins."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperを再起動して、すべてのプラグインのアップデートを完了します。"
+            "value" : "Hearsayを再起動して、すべてのプラグインのアップデートを完了します。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Перезапускает TypeWhisper, чтобы завершить все обновления плагинов."
+            "value" : "Перезапускает Hearsay, чтобы завершить все обновления плагинов."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "重新启动 TypeWhisper 以完成所有插件更新。"
+            "value" : "重新启动 Hearsay 以完成所有插件更新。"
           }
         }
       }
     },
     "TypeWhisper is still recording, transcribing or downloading a plugin. Restarting now stops it." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay is still recording, transcribing or downloading a plugin. Restarting now stops it."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper nimmt noch auf, transkribiert oder lädt ein Plugin. Ein Neustart jetzt bricht das ab."
+            "value" : "Hearsay nimmt noch auf, transkribiert oder lädt ein Plugin. Ein Neustart jetzt bricht das ab."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper todavía está grabando, transcribiendo o descargando un plugin. Si reinicias ahora, se detendrá."
+            "value" : "Hearsay todavía está grabando, transcribiendo o descargando un plugin. Si reinicias ahora, se detendrá."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperはまだ録音、文字起こし、またはプラグインのダウンロード中です。今すぐ再起動すると中断されます。"
+            "value" : "Hearsayはまだ録音、文字起こし、またはプラグインのダウンロード中です。今すぐ再起動すると中断されます。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper ещё записывает, распознаёт речь или скачивает плагин. Перезапуск сейчас прервёт эту работу."
+            "value" : "Hearsay ещё записывает, распознаёт речь или скачивает плагин. Перезапуск сейчас прервёт эту работу."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 仍在录音、转录或下载插件。现在重启会中断这项工作。"
+            "value" : "Hearsay 仍在录音、转录或下载插件。现在重启会中断这项工作。"
           }
         }
       }
@@ -57578,34 +57722,40 @@
       "comment" : "A message that appears when TypeWhisper needs to be restarted to finish updating.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart Hearsay to finish updating."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Перезапустите TypeWhisper для завершения обновления."
+            "value" : "Перезапустите Hearsay для завершения обновления."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reinicia TypeWhisper para terminar la actualización."
+            "value" : "Reinicia Hearsay para terminar la actualización."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperを再起動してアップデートを完了してください。"
+            "value" : "Hearsayを再起動してアップデートを完了してください。"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Starte TypeWhisper neu, um das Update abzuschließen."
+            "value" : "Starte Hearsay neu, um das Update abzuschließen."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "重新启动 TypeWhisper 以完成更新。"
+            "value" : "重新启动 Hearsay 以完成更新。"
           }
         }
       }
@@ -61275,28 +61425,34 @@
     },
     "Start with TypeWhisper defaults. You can add term packs later." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start with Hearsay defaults. You can add term packs later."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Начните с настроек TypeWhisper по умолчанию. Наборы терминов можно добавить позже."
+            "value" : "Начните с настроек Hearsay по умолчанию. Наборы терминов можно добавить позже."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Empieza con los valores predeterminados de TypeWhisper. Puedes agregar paquetes de términos más tarde."
+            "value" : "Empieza con los valores predeterminados de Hearsay. Puedes agregar paquetes de términos más tarde."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperのデフォルトから開始します。用語パックは後から追加できます。"
+            "value" : "Hearsayのデフォルトから開始します。用語パックは後から追加できます。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "从 TypeWhisper 默认设置开始，之后可以添加术语包。"
+            "value" : "从 Hearsay 默认设置开始，之后可以添加术语包。"
           }
         }
       }
@@ -61872,34 +62028,40 @@
     },
     "Works in standard macOS text fields, such as in Notes and TextEdit. Text fields on web pages, Microsoft Office, Electron apps and terminals ignore live updates and receive the transcript when you stop. When TypeWhisper can read the field focused at the start of the recording, that field stays the final insertion target, also in apps that require paste. Otherwise, the transcript goes to the field focused when you stop. If the start field can no longer be restored safely, the final transcript remains in Recent Transcriptions." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Works in standard macOS text fields, such as in Notes and TextEdit. Text fields on web pages, Microsoft Office, Electron apps and terminals ignore live updates and receive the transcript when you stop. When Hearsay can read the field focused at the start of the recording, that field stays the final insertion target, also in apps that require paste. Otherwise, the transcript goes to the field focused when you stop. If the start field can no longer be restored safely, the final transcript remains in Recent Transcriptions."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Работает в стандартных текстовых полях macOS, например в «Заметках» и TextEdit. Текстовые поля веб-страниц, Microsoft Office, приложений Electron и терминалов игнорируют обновления в реальном времени и получают расшифровку при остановке. Если TypeWhisper может прочитать поле, активное в начале записи, оно остаётся целью итоговой вставки, в том числе в приложениях, требующих вставки через буфер обмена. В противном случае расшифровка попадёт в поле, активное при остановке. Если исходное поле нельзя безопасно восстановить, итоговая расшифровка останется в недавних расшифровках."
+            "value" : "Работает в стандартных текстовых полях macOS, например в «Заметках» и TextEdit. Текстовые поля веб-страниц, Microsoft Office, приложений Electron и терминалов игнорируют обновления в реальном времени и получают расшифровку при остановке. Если Hearsay может прочитать поле, активное в начале записи, оно остаётся целью итоговой вставки, в том числе в приложениях, требующих вставки через буфер обмена. В противном случае расшифровка попадёт в поле, активное при остановке. Если исходное поле нельзя безопасно восстановить, итоговая расшифровка останется в недавних расшифровках."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Funktioniert in normalen macOS-Textfeldern, etwa in Notizen und TextEdit. Textfelder auf Webseiten, Microsoft Office, Electron-Apps und Terminals ignorieren Live-Updates und erhalten das Transkript, wenn du die Aufnahme beendest. Kann TypeWhisper das beim Aufnahmestart fokussierte Feld lesen, bleibt es das endgültige Einfügeziel, auch in Apps, die Einfügen benötigen. Sonst geht das Transkript in das Feld, das beim Beenden fokussiert ist. Wenn das Startfeld nicht mehr sicher wiederhergestellt werden kann, bleibt das endgültige Transkript unter „Letzte Transkriptionen“ verfügbar."
+            "value" : "Funktioniert in normalen macOS-Textfeldern, etwa in Notizen und TextEdit. Textfelder auf Webseiten, Microsoft Office, Electron-Apps und Terminals ignorieren Live-Updates und erhalten das Transkript, wenn du die Aufnahme beendest. Kann Hearsay das beim Aufnahmestart fokussierte Feld lesen, bleibt es das endgültige Einfügeziel, auch in Apps, die Einfügen benötigen. Sonst geht das Transkript in das Feld, das beim Beenden fokussiert ist. Wenn das Startfeld nicht mehr sicher wiederhergestellt werden kann, bleibt das endgültige Transkript unter „Letzte Transkriptionen“ verfügbar."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Funciona en los campos de texto estándar de macOS, como en Notas y TextEdit. Los campos de texto de páginas web, Microsoft Office, las apps de Electron y los terminales ignoran las actualizaciones en directo y reciben la transcripción al detener la grabación. Si TypeWhisper puede leer el campo activo al empezar la grabación, ese campo sigue siendo el destino final de la inserción, también en apps que requieren pegar. Si no, la transcripción va al campo activo al detener la grabación. Si el campo inicial ya no se puede restaurar de forma segura, la transcripción final queda disponible en Transcripciones recientes."
+            "value" : "Funciona en los campos de texto estándar de macOS, como en Notas y TextEdit. Los campos de texto de páginas web, Microsoft Office, las apps de Electron y los terminales ignoran las actualizaciones en directo y reciben la transcripción al detener la grabación. Si Hearsay puede leer el campo activo al empezar la grabación, ese campo sigue siendo el destino final de la inserción, también en apps que requieren pegar. Si no, la transcripción va al campo activo al detener la grabación. Si el campo inicial ya no se puede restaurar de forma segura, la transcripción final queda disponible en Transcripciones recientes."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "メモやテキストエディットなど、macOS の標準テキストフィールドで動作します。Web ページのテキストフィールド、Microsoft Office、Electron アプリ、ターミナルはライブ更新を無視し、録音を停止したときに文字起こしを受け取ります。録音開始時にフォーカスされていたフィールドを TypeWhisper が読み取れる場合、ペーストが必要なアプリでも、そのフィールドが最終的な挿入先になります。読み取れない場合は、停止時にフォーカスされているフィールドに挿入されます。開始時のフィールドを安全に復元できなくなった場合、最終的な文字起こしは「最近の文字起こし」に残ります。"
+            "value" : "メモやテキストエディットなど、macOS の標準テキストフィールドで動作します。Web ページのテキストフィールド、Microsoft Office、Electron アプリ、ターミナルはライブ更新を無視し、録音を停止したときに文字起こしを受け取ります。録音開始時にフォーカスされていたフィールドを Hearsay が読み取れる場合、ペーストが必要なアプリでも、そのフィールドが最終的な挿入先になります。読み取れない場合は、停止時にフォーカスされているフィールドに挿入されます。開始時のフィールドを安全に復元できなくなった場合、最終的な文字起こしは「最近の文字起こし」に残ります。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "适用于 macOS 标准文本字段，例如备忘录和文本编辑。网页中的文本字段、Microsoft Office、Electron 应用和终端会忽略实时更新，并在您停止录音时接收转录。如果 TypeWhisper 能读取录音开始时聚焦的字段，该字段会保持为最终插入目标，包括需要粘贴的应用。否则，转录会插入停止时聚焦的字段。如果无法再安全恢复起始字段，最终转录会保留在“最近的转录”中。"
+            "value" : "适用于 macOS 标准文本字段，例如备忘录和文本编辑。网页中的文本字段、Microsoft Office、Electron 应用和终端会忽略实时更新，并在您停止录音时接收转录。如果 Hearsay 能读取录音开始时聚焦的字段，该字段会保持为最终插入目标，包括需要粘贴的应用。否则，转录会插入停止时聚焦的字段。如果无法再安全恢复起始字段，最终转录会保留在“最近的转录”中。"
           }
         }
       }
@@ -62754,34 +62916,40 @@
     },
     "Teach TypeWhisper your corrections and keep dictionaries and snippets in sync across Macs." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teach Hearsay your corrections and keep dictionaries and snippets in sync across Macs."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Обучайте TypeWhisper своим исправлениям и синхронизируйте словари и сниппеты между компьютерами Mac."
+            "value" : "Обучайте Hearsay своим исправлениям и синхронизируйте словари и сниппеты между компьютерами Mac."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bringe TypeWhisper deine Korrekturen bei und halte Wörterbücher und Snippets auf deinen Macs synchron."
+            "value" : "Bringe Hearsay deine Korrekturen bei und halte Wörterbücher und Snippets auf deinen Macs synchron."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enseña a TypeWhisper tus correcciones y mantén los diccionarios y fragmentos sincronizados entre tus Mac."
+            "value" : "Enseña a Hearsay tus correcciones y mantén los diccionarios y fragmentos sincronizados entre tus Mac."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "让 TypeWhisper 学习你的纠正习惯，并在多台 Mac 之间同步词典和快捷短语。"
+            "value" : "让 Hearsay 学习你的纠正习惯，并在多台 Mac 之间同步词典和快捷短语。"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperに修正内容を学習させ、複数のMacで辞書とスニペットを同期します。"
+            "value" : "Hearsayに修正内容を学習させ、複数のMacで辞書とスニペットを同期します。"
           }
         }
       }
@@ -64430,34 +64598,40 @@
     },
     "The language change will take effect after restarting TypeWhisper." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The language change will take effect after restarting Hearsay."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Изменение языка вступит в силу после перезапуска TypeWhisper."
+            "value" : "Изменение языка вступит в силу после перезапуска Hearsay."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Sprachänderung wird nach einem Neustart von TypeWhisper wirksam."
+            "value" : "Die Sprachänderung wird nach einem Neustart von Hearsay wirksam."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El cambio de idioma se aplicará después de reiniciar TypeWhisper."
+            "value" : "El cambio de idioma se aplicará después de reiniciar Hearsay."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "言語の変更はTypeWhisperを再起動した後に反映されます。"
+            "value" : "言語の変更はHearsayを再起動した後に反映されます。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "重新启动 TypeWhisper 后，语言更改才会生效。"
+            "value" : "重新启动 Hearsay 后，语言更改才会生效。"
           }
         }
       }
@@ -65010,34 +65184,40 @@
     },
     "These plugins could not be updated: %@. Restart TypeWhisper to finish updating %@." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These plugins could not be updated: %@. Restart Hearsay to finish updating %@."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Plugins konnten nicht aktualisiert werden: %1$@. Starte TypeWhisper neu, um die Aktualisierung von %2$@ abzuschließen."
+            "value" : "Diese Plugins konnten nicht aktualisiert werden: %1$@. Starte Hearsay neu, um die Aktualisierung von %2$@ abzuschließen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudieron actualizar estos plugins: %1$@. Reinicia TypeWhisper para terminar de actualizar %2$@."
+            "value" : "No se pudieron actualizar estos plugins: %1$@. Reinicia Hearsay para terminar de actualizar %2$@."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "次のプラグインを更新できませんでした：%1$@。TypeWhisperを再起動して、%2$@のアップデートを完了してください。"
+            "value" : "次のプラグインを更新できませんでした：%1$@。Hearsayを再起動して、%2$@のアップデートを完了してください。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не удалось обновить плагины: %1$@. Перезапустите TypeWhisper, чтобы завершить обновление: %2$@."
+            "value" : "Не удалось обновить плагины: %1$@. Перезапустите Hearsay, чтобы завершить обновление: %2$@."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "以下插件无法更新：%1$@。重新启动 TypeWhisper 以完成 %2$@ 的更新。"
+            "value" : "以下插件无法更新：%1$@。重新启动 Hearsay 以完成 %2$@ 的更新。"
           }
         }
       }
@@ -65045,34 +65225,40 @@
     "These plugins could not be updated: %@. Successful updates remain installed. TypeWhisper was not restarted." : {
       "comment" : "An alert message listing failed plugin updates and explaining why the app did not restart. The argument is a comma-separated list of plugin names.",
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These plugins could not be updated: %@. Successful updates remain installed. Hearsay was not restarted."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не удалось обновить плагины: %@. Установленные обновления сохранены. TypeWhisper не перезапускался."
+            "value" : "Не удалось обновить плагины: %@. Установленные обновления сохранены. Hearsay не перезапускался."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Plugins konnten nicht aktualisiert werden: %1$@. Erfolgreiche Updates bleiben installiert. TypeWhisper wurde nicht neu gestartet."
+            "value" : "Diese Plugins konnten nicht aktualisiert werden: %1$@. Erfolgreiche Updates bleiben installiert. Hearsay wurde nicht neu gestartet."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudieron actualizar estos plugins: %@. Las actualizaciones correctas siguen instaladas. TypeWhisper no se reinició."
+            "value" : "No se pudieron actualizar estos plugins: %@. Las actualizaciones correctas siguen instaladas. Hearsay no se reinició."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "次のプラグインを更新できませんでした：%1$@。成功した更新はインストールされたままです。TypeWhisperは再起動されませんでした。"
+            "value" : "次のプラグインを更新できませんでした：%1$@。成功した更新はインストールされたままです。Hearsayは再起動されませんでした。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "以下插件无法更新：%1$@。成功的更新仍保持已安装状态。TypeWhisper 未重新启动。"
+            "value" : "以下插件无法更新：%1$@。成功的更新仍保持已安装状态。Hearsay 未重新启动。"
           }
         }
       }
@@ -65719,28 +65905,34 @@
     },
     "This microphone can't be used by TypeWhisper for preview or recording." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This microphone can't be used by Hearsay for preview or recording."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper не может использовать этот микрофон для предпросмотра или записи."
+            "value" : "Hearsay не может использовать этот микрофон для предпросмотра или записи."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper no puede usar este micrófono para la vista previa ni para grabar."
+            "value" : "Hearsay no puede usar este micrófono para la vista previa ni para grabar."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このマイクは、プレビューまたは録音のためにTypeWhisperで使用することはできません。"
+            "value" : "このマイクは、プレビューまたは録音のためにHearsayで使用することはできません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 无法使用此麦克风进行预览或录音。"
+            "value" : "Hearsay 无法使用此麦克风进行预览或录音。"
           }
         }
       }
@@ -66944,7 +67136,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "По умолчанию TypeWhisper распознаёт речь и вставляет текст без обработки языковой моделью. Если включены встроенные команды, они могут изменить текст."
+            "value" : "По умолчанию Hearsay распознаёт речь и вставляет текст без обработки языковой моделью. Если включены встроенные команды, они могут изменить текст."
           }
         },
         "es" : {
@@ -68079,68 +68271,80 @@
       "comment" : "The title of the application.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper"
+            "value" : "Hearsay"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper"
+            "value" : "Hearsay"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper"
+            "value" : "Hearsay"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper"
+            "value" : "Hearsay"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper"
+            "value" : "Hearsay"
           }
         }
       }
     },
     "TypeWhisper can watch the target text field briefly after direct dictation insertion and learn only confident corrections. Ambiguous edits are skipped." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay can watch the target text field briefly after direct dictation insertion and learn only confident corrections. Ambiguous edits are skipped."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper может ненадолго отслеживать целевое текстовое поле после прямой вставки диктовки и обучаться только на однозначных исправлениях. Неоднозначные изменения пропускаются."
+            "value" : "Hearsay может ненадолго отслеживать целевое текстовое поле после прямой вставки диктовки и обучаться только на однозначных исправлениях. Неоднозначные изменения пропускаются."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper kann das Ziel-Textfeld kurz nach direktem Diktat-Einfügen beobachten und nur sichere Korrekturen lernen. Uneindeutige Bearbeitungen werden übersprungen."
+            "value" : "Hearsay kann das Ziel-Textfeld kurz nach direktem Diktat-Einfügen beobachten und nur sichere Korrekturen lernen. Uneindeutige Bearbeitungen werden übersprungen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper puede observar brevemente el campo de texto de destino después de insertar un dictado directamente y aprender solo las correcciones claras. Los cambios ambiguos se omiten."
+            "value" : "Hearsay puede observar brevemente el campo de texto de destino después de insertar un dictado directamente y aprender solo las correcciones claras. Los cambios ambiguos se omiten."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 可在直接听写插入后短暂监视目标文本框，仅学习明确可信的纠正。含义不明确的编辑会被跳过。"
+            "value" : "Hearsay 可在直接听写插入后短暂监视目标文本框，仅学习明确可信的纠正。含义不明确的编辑会被跳过。"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperは音声入力を直接挿入した後、入力欄を短時間確認し、確実に判断できる修正のみを学習します。判断が曖昧な編集は学習しません。"
+            "value" : "Hearsayは音声入力を直接挿入した後、入力欄を短時間確認し、確実に判断できる修正のみを学習します。判断が曖昧な編集は学習しません。"
           }
         }
       }
@@ -68149,102 +68353,120 @@
       "comment" : "The name of the app in development mode.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper Dev"
+            "value" : "Hearsay"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper Dev"
+            "value" : "Hearsay"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper Dev"
+            "value" : "Hearsay"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper Dev"
+            "value" : "Hearsay"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper Dev"
+            "value" : "Hearsay"
           }
         }
       }
     },
     "TypeWhisper gets better with every workflow" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay gets better with every workflow"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper становится лучше с каждым сценарием"
+            "value" : "Hearsay становится лучше с каждым сценарием"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper wird mit jedem Workflow besser"
+            "value" : "Hearsay wird mit jedem Workflow besser"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper mejora con cada flujo de trabajo"
+            "value" : "Hearsay mejora con cada flujo de trabajo"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "通过工作流，让 TypeWhisper 更贴合你的使用方式"
+            "value" : "通过工作流，让 Hearsay 更贴合你的使用方式"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使うたびにTypeWhisperが使いやすくなります"
+            "value" : "使うたびにHearsayが使いやすくなります"
           }
         }
       }
     },
     "TypeWhisper hides both icons until a window opens. To reopen Settings later, launch TypeWhisper from Spotlight or the Applications folder." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay hides both icons until a window opens. To reopen Settings later, launch Hearsay from Spotlight or the Applications folder."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper скрывает оба значка до открытия окна. Чтобы позже открыть настройки, запустите TypeWhisper через Spotlight или из папки «Программы»."
+            "value" : "Hearsay скрывает оба значка до открытия окна. Чтобы позже открыть настройки, запустите Hearsay через Spotlight или из папки «Программы»."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper blendet beide Symbole aus, bis wieder ein Fenster geöffnet wird. Um die Einstellungen später erneut zu öffnen, starte TypeWhisper über Spotlight oder den Programme-Ordner."
+            "value" : "Hearsay blendet beide Symbole aus, bis wieder ein Fenster geöffnet wird. Um die Einstellungen später erneut zu öffnen, starte Hearsay über Spotlight oder den Programme-Ordner."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper oculta ambos iconos hasta que se abre una ventana. Para volver a abrir Ajustes más tarde, abre TypeWhisper desde Spotlight o la carpeta Aplicaciones."
+            "value" : "Hearsay oculta ambos iconos hasta que se abre una ventana. Para volver a abrir Ajustes más tarde, abre Hearsay desde Spotlight o la carpeta Aplicaciones."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperは、再度ウィンドウを開くまで両方のシンボルを非表示にします。後で設定を開きたい場合は、SpotlightまたはアプリケーションフォルダーからTypeWhisperを起動してください。"
+            "value" : "Hearsayは、再度ウィンドウを開くまで両方のシンボルを非表示にします。後で設定を開きたい場合は、SpotlightまたはアプリケーションフォルダーからHearsayを起動してください。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 会隐藏两个图标，直到窗口打开。如需再次打开设置，请从 Spotlight 或“应用程序”文件夹启动 TypeWhisper。"
+            "value" : "Hearsay 会隐藏两个图标，直到窗口打开。如需再次打开设置，请从 Spotlight 或“应用程序”文件夹启动 Hearsay。"
           }
         }
       }
@@ -68319,28 +68541,34 @@
     },
     "TypeWhisper is ready to help you work faster." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay is ready to help you work faster."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper готов помочь вам работать быстрее."
+            "value" : "Hearsay готов помочь вам работать быстрее."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper está listo para ayudarte a trabajar más rápido."
+            "value" : "Hearsay está listo para ayudarte a trabajar más rápido."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperで作業を効率化する準備が整いました。"
+            "value" : "Hearsayで作業を効率化する準備が整いました。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 已准备就绪，可以帮助你提高效率。"
+            "value" : "Hearsay 已准备就绪，可以帮助你提高效率。"
           }
         }
       }
@@ -68349,124 +68577,148 @@
       "comment" : "A message displayed below the success screen in the try it out step of the setup wizard.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay is ready to use in any app."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper готов к использованию в любом приложении."
+            "value" : "Hearsay готов к использованию в любом приложении."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du kannst TypeWhisper jetzt in jeder App verwenden."
+            "value" : "Du kannst Hearsay jetzt in jeder App verwenden."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper ya se puede usar en cualquier app."
+            "value" : "Hearsay ya se puede usar en cualquier app."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperは今やどのアプリでも使用可能です。"
+            "value" : "Hearsayは今やどのアプリでも使用可能です。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 已准备就绪，可在任何应用中使用。"
+            "value" : "Hearsay 已准备就绪，可在任何应用中使用。"
           }
         }
       }
     },
     "TypeWhisper learns confident corrections after direct insertion, without asking for every edit." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay learns confident corrections after direct insertion, without asking for every edit."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper обучается на однозначных исправлениях после прямой вставки, не запрашивая подтверждение каждого изменения."
+            "value" : "Hearsay обучается на однозначных исправлениях после прямой вставки, не запрашивая подтверждение каждого изменения."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper lernt sichere Korrekturen nach direktem Einfügen, ohne bei jeder Bearbeitung nachzufragen."
+            "value" : "Hearsay lernt sichere Korrekturen nach direktem Einfügen, ohne bei jeder Bearbeitung nachzufragen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper aprende las correcciones claras después de la inserción directa, sin preguntar por cada cambio."
+            "value" : "Hearsay aprende las correcciones claras después de la inserción directa, sin preguntar por cada cambio."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 在直接插入后会自动学习明确可信的纠正，无需询问每次编辑。"
+            "value" : "Hearsay 在直接插入后会自动学习明确可信的纠正，无需询问每次编辑。"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperは直接入力後の修正のうち、確実に判断できるものを学習します。編集のたびに確認することはありません。"
+            "value" : "Hearsayは直接入力後の修正のうち、確実に判断できるものを学習します。編集のたびに確認することはありません。"
           }
         }
       }
     },
     "TypeWhisper needs access to work on your Mac." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay needs access to work on your Mac."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешите TypeWhisper доступ к необходимым функциям macOS."
+            "value" : "Разрешите Hearsay доступ к необходимым функциям macOS."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper necesita acceso para funcionar en tu Mac."
+            "value" : "Hearsay necesita acceso para funcionar en tu Mac."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperをMacで動作させるにはアクセス権が必要です。"
+            "value" : "HearsayをMacで動作させるにはアクセス権が必要です。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 需要以下权限才能在你的 Mac 上运行。"
+            "value" : "Hearsay 需要以下权限才能在你的 Mac 上运行。"
           }
         }
       }
     },
     "TypeWhisper only inserts the dictated text." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay only inserts the dictated text."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper только вставляет продиктованный текст."
+            "value" : "Hearsay только вставляет продиктованный текст."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper solo inserta el texto dictado."
+            "value" : "Hearsay solo inserta el texto dictado."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperはディクテーションしたテキストのみを挿入します。"
+            "value" : "Hearsayはディクテーションしたテキストのみを挿入します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 仅插入听写文本。"
+            "value" : "Hearsay 仅插入听写文本。"
           }
         }
       }
@@ -68503,226 +68755,268 @@
     },
     "TypeWhisper Setup" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay Setup"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Настройка TypeWhisper"
+            "value" : "Настройка Hearsay"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Configuración de TypeWhisper"
+            "value" : "Configuración de Hearsay"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper セットアップ"
+            "value" : "Hearsay セットアップ"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 设置"
+            "value" : "Hearsay 设置"
           }
         }
       }
     },
     "TypeWhisper stays accessible via the Dock icon." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay stays accessible via the Dock icon."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper остаётся доступен через значок в Dock."
+            "value" : "Hearsay остаётся доступен через значок в Dock."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper bleibt über das Dock-Symbol erreichbar."
+            "value" : "Hearsay bleibt über das Dock-Symbol erreichbar."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper sigue disponible desde el icono del Dock."
+            "value" : "Hearsay sigue disponible desde el icono del Dock."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperはドックのシンボルを通じてアクセス可能です。"
+            "value" : "Hearsayはドックのシンボルを通じてアクセス可能です。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你可以随时通过程序坞图标打开 TypeWhisper。"
+            "value" : "你可以随时通过程序坞图标打开 Hearsay。"
           }
         }
       }
     },
     "TypeWhisper stays in the menu bar and hides its Dock icon while no window is open." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay stays in the menu bar and hides its Dock icon while no window is open."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper остаётся в строке меню и скрывает значок в Dock, пока ни одно окно не открыто."
+            "value" : "Hearsay остаётся в строке меню и скрывает значок в Dock, пока ни одно окно не открыто."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper bleibt in der Menüleiste und blendet sein Dock-Symbol aus, solange kein Fenster geöffnet ist."
+            "value" : "Hearsay bleibt in der Menüleiste und blendet sein Dock-Symbol aus, solange kein Fenster geöffnet ist."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper permanece en la barra de menús y oculta su icono del Dock mientras no haya ninguna ventana abierta."
+            "value" : "Hearsay permanece en la barra de menús y oculta su icono del Dock mientras no haya ninguna ventana abierta."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperはメニューバーに表示され、ウィンドウが開いていない間はドックのシンボルを非表示にします。"
+            "value" : "Hearsayはメニューバーに表示され、ウィンドウが開いていない間はドックのシンボルを非表示にします。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "没有窗口打开时，TypeWhisper 会保留在菜单栏中并隐藏程序坞图标。"
+            "value" : "没有窗口打开时，Hearsay 会保留在菜单栏中并隐藏程序坞图标。"
           }
         }
       }
     },
     "TypeWhisper user data is unavailable." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay user data is unavailable."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Данные пользователя TypeWhisper недоступны."
+            "value" : "Данные пользователя Hearsay недоступны."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper-Benutzerdaten sind nicht verfügbar."
+            "value" : "Hearsay-Benutzerdaten sind nicht verfügbar."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los datos de usuario de TypeWhisper no están disponibles."
+            "value" : "Los datos de usuario de Hearsay no están disponibles."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperのユーザー情報が利用できません。"
+            "value" : "Hearsayのユーザー情報が利用できません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法访问 TypeWhisper 用户数据。"
+            "value" : "无法访问 Hearsay 用户数据。"
           }
         }
       }
     },
     "TypeWhisper will start automatically when you log in." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay will start automatically when you log in."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper будет открываться при входе в систему."
+            "value" : "Hearsay будет открываться при входе в систему."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper startet automatisch bei der Anmeldung."
+            "value" : "Hearsay startet automatisch bei der Anmeldung."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper se abrirá automáticamente al iniciar sesión."
+            "value" : "Hearsay se abrirá automáticamente al iniciar sesión."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ログイン時にTypeWhisperを自動起動します。"
+            "value" : "ログイン時にHearsayを自動起動します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "登录系统时，TypeWhisper 将自动启动。"
+            "value" : "登录系统时，Hearsay 将自动启动。"
           }
         }
       }
     },
     "TypeWhisper works with Raycast. Start dictation and more directly from your launcher." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay works with Raycast. Start dictation and more directly from your launcher."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper работает с Raycast. Запускайте диктовку и другие функции непосредственно из лаунчера."
+            "value" : "Hearsay работает с Raycast. Запускайте диктовку и другие функции непосредственно из лаунчера."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper funktioniert mit Raycast. Starte Diktat und mehr direkt aus deinem Launcher."
+            "value" : "Hearsay funktioniert mit Raycast. Starte Diktat und mehr direkt aus deinem Launcher."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper funciona con Raycast. Inicia el dictado y mucho más directamente desde tu lanzador."
+            "value" : "Hearsay funciona con Raycast. Inicia el dictado y mucho más directamente desde tu lanzador."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperはRaycastと連携します。ランチャーから直接音声入力やその他の機能を起動できます。"
+            "value" : "HearsayはRaycastと連携します。ランチャーから直接音声入力やその他の機能を起動できます。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 支持 Raycast，可直接从启动器开始听写并使用更多功能。"
+            "value" : "Hearsay 支持 Raycast，可直接从启动器开始听写并使用更多功能。"
           }
         }
       }
     },
     "TypeWhisper works with Raycast. Start dictation and more directly from your launcher. Requires the API server to be running." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay works with Raycast. Start dictation and more directly from your launcher. Requires the API server to be running."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper работает с Raycast. Запускайте диктовку и другие функции непосредственно из лаунчера. Требуется запущенный сервер API."
+            "value" : "Hearsay работает с Raycast. Запускайте диктовку и другие функции непосредственно из лаунчера. Требуется запущенный сервер API."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper funciona con Raycast. Inicia el dictado y mucho más directamente desde tu lanzador. Requiere que el servidor API esté en ejecución."
+            "value" : "Hearsay funciona con Raycast. Inicia el dictado y mucho más directamente desde tu lanzador. Requiere que el servidor API esté en ejecución."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperはRaycastと連携できます。ランチャーから直接ディクテーションなどを開始できます。APIサーバーが実行中である必要があります。"
+            "value" : "HearsayはRaycastと連携できます。ランチャーから直接ディクテーションなどを開始できます。APIサーバーが実行中である必要があります。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 支持 Raycast，可直接从启动器开始听写并使用更多功能。使用时需要运行 API 服务器。"
+            "value" : "Hearsay 支持 Raycast，可直接从启动器开始听写并使用更多功能。使用时需要运行 API 服务器。"
           }
         }
       }
@@ -71664,68 +71958,80 @@
     },
     "Welcome to TypeWhisper" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Hearsay"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добро пожаловать в TypeWhisper"
+            "value" : "Добро пожаловать в Hearsay"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Willkommen bei TypeWhisper"
+            "value" : "Willkommen bei Hearsay"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Te damos la bienvenida a TypeWhisper"
+            "value" : "Te damos la bienvenida a Hearsay"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperへようこそ"
+            "value" : "Hearsayへようこそ"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "欢迎使用 TypeWhisper"
+            "value" : "欢迎使用 Hearsay"
           }
         }
       }
     },
     "Welcome to TypeWhisper!" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Hearsay!"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добро пожаловать в TypeWhisper!"
+            "value" : "Добро пожаловать в Hearsay!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Willkommen bei TypeWhisper!"
+            "value" : "Willkommen bei Hearsay!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¡Te damos la bienvenida a TypeWhisper!"
+            "value" : "¡Te damos la bienvenida a Hearsay!"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperへようこそ！"
+            "value" : "Hearsayへようこそ！"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "欢迎使用 TypeWhisper！"
+            "value" : "欢迎使用 Hearsay！"
           }
         }
       }
@@ -71766,62 +72072,74 @@
     },
     "When disabled, TypeWhisper skips live transcript requests for the indicator and only runs the final transcription after you stop recording." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When disabled, Hearsay skips live transcript requests for the indicator and only runs the final transcription after you stop recording."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Если отключено, TypeWhisper пропускает запросы предпросмотра для индикатора и выполняет только итоговое распознавание после остановки записи."
+            "value" : "Если отключено, Hearsay пропускает запросы предпросмотра для индикатора и выполняет только итоговое распознавание после остановки записи."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si está desactivado, TypeWhisper omite las solicitudes de transcripción en vivo para el indicador y solo ejecuta la transcripción final cuando dejas de grabar."
+            "value" : "Si está desactivado, Hearsay omite las solicitudes de transcripción en vivo para el indicador y solo ejecuta la transcripción final cuando dejas de grabar."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "無効にすると、TypeWhisperはインジケーター用のライブテキストリクエストをスキップし、録音を停止した後にのみ最終的なテキスト生成が実行されます。"
+            "value" : "無効にすると、Hearsayはインジケーター用のライブテキストリクエストをスキップし、録音を停止した後にのみ最終的なテキスト生成が実行されます。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "禁用后，TypeWhisper 会跳过为指示器进行的实时转录请求，仅在你停止录音后运行最终转录。"
+            "value" : "禁用后，Hearsay 会跳过为指示器进行的实时转录请求，仅在你停止录音后运行最终转录。"
           }
         }
       }
     },
     "When enabled, TypeWhisper uses target-app rules and available cursor context for smarter insertion. Workflow output format settings still choose the inserted format for each workflow." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When enabled, Hearsay uses target-app rules and available cursor context for smarter insertion. Workflow output format settings still choose the inserted format for each workflow."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Если настройка включена, TypeWhisper учитывает особенности приложения и доступный текст вокруг курсора для более точной вставки. Формат вставки по-прежнему задаётся в настройках вывода сценария."
+            "value" : "Если настройка включена, Hearsay учитывает особенности приложения и доступный текст вокруг курсора для более точной вставки. Формат вставки по-прежнему задаётся в настройках вывода сценария."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wenn aktiviert, nutzt TypeWhisper Regeln der Ziel-App und verfügbaren Cursor-Kontext für intelligenteres Einfügen. Die Ausgabeformat-Einstellungen des Workflows bestimmen weiterhin das eingefügte Format für jeden Workflow."
+            "value" : "Wenn aktiviert, nutzt Hearsay Regeln der Ziel-App und verfügbaren Cursor-Kontext für intelligenteres Einfügen. Die Ausgabeformat-Einstellungen des Workflows bestimmen weiterhin das eingefügte Format für jeden Workflow."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si está activado, TypeWhisper usa reglas de la app de destino y el contexto disponible del cursor para insertar de forma más inteligente. Los ajustes de formato de salida de cada flujo de trabajo siguen eligiendo el formato que se inserta."
+            "value" : "Si está activado, Hearsay usa reglas de la app de destino y el contexto disponible del cursor para insertar de forma más inteligente. Los ajustes de formato de salida de cada flujo de trabajo siguen eligiendo el formato que se inserta."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "有効にすると、TypeWhisper は対象アプリのルールと利用可能なカーソルの文脈を使って、よりスマートに挿入します。ワークフローの出力形式設定は、各ワークフローで挿入する形式を引き続き決定します。"
+            "value" : "有効にすると、Hearsay は対象アプリのルールと利用可能なカーソルの文脈を使って、よりスマートに挿入します。ワークフローの出力形式設定は、各ワークフローで挿入する形式を引き続き決定します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "启用后，TypeWhisper 会结合目标应用规则和可用的光标上下文，更智能地插入文本。每个工作流最终仍按其输出格式设置插入内容。"
+            "value" : "启用后，Hearsay 会结合目标应用规则和可用的光标上下文，更智能地插入文本。每个工作流最终仍按其输出格式设置插入内容。"
           }
         }
       }
@@ -73305,37 +73623,37 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper начнёт запись, когда вы присоединитесь к встрече."
+            "value" : "Hearsay начнёт запись, когда вы присоединитесь к встрече."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper startet die Aufnahme, sobald du diesem Meeting beitrittst."
+            "value" : "Hearsay startet die Aufnahme, sobald du diesem Meeting beitrittst."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper will start recording when you join this meeting."
+            "value" : "Hearsay will start recording when you join this meeting."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper empezará a grabar cuando te unas a esta reunión."
+            "value" : "Hearsay empezará a grabar cuando te unas a esta reunión."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このミーティングに参加すると、TypeWhisperが録音を開始します。"
+            "value" : "このミーティングに参加すると、Hearsayが録音を開始します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "加入此会议后，TypeWhisper 会开始录音。"
+            "value" : "加入此会议后，Hearsay 会开始录音。"
           }
         }
       }
@@ -74705,37 +75023,37 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Данные календаря остаются на этом Mac. При обнаружении встречи TypeWhisper проверяет лишь, активны ли звук или камера, и не считывает содержимое аудио или видео. Названия встреч используются только в локальных уведомлениях, настройках и именах файлов записей."
+            "value" : "Данные календаря остаются на этом Mac. При обнаружении встречи Hearsay проверяет лишь, активны ли звук или камера, и не считывает содержимое аудио или видео. Названия встреч используются только в локальных уведомлениях, настройках и именах файлов записей."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kalenderdaten bleiben auf diesem Mac. TypeWhisper erkennt nur, ob Meeting-Audio oder eine Kamera aktiv ist, und liest keine Audio- oder Bildinhalte. Titel werden nur in lokalen Mitteilungen, Einstellungen und Dateinamen verwendet."
+            "value" : "Kalenderdaten bleiben auf diesem Mac. Hearsay erkennt nur, ob Meeting-Audio oder eine Kamera aktiv ist, und liest keine Audio- oder Bildinhalte. Titel werden nur in lokalen Mitteilungen, Einstellungen und Dateinamen verwendet."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calendar data stays on this Mac. TypeWhisper detects only whether meeting audio or a camera is active and never reads audio or video content. Titles are used only in local notifications, settings, and recording filenames."
+            "value" : "Calendar data stays on this Mac. Hearsay detects only whether meeting audio or a camera is active and never reads audio or video content. Titles are used only in local notifications, settings, and recording filenames."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los datos del calendario se quedan en este Mac. TypeWhisper solo detecta si el audio de una reunión o una cámara están activos y nunca lee el contenido de audio o video. Los títulos solo se usan en notificaciones locales, en los ajustes y en los nombres de archivo de las grabaciones."
+            "value" : "Los datos del calendario se quedan en este Mac. Hearsay solo detecta si el audio de una reunión o una cámara están activos y nunca lee el contenido de audio o video. Los títulos solo se usan en notificaciones locales, en los ajustes y en los nombres de archivo de las grabaciones."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "カレンダーデータはこのMacにのみ保存されます。TypeWhisperはミーティング音声またはカメラが使用中かどうかだけを検出し、音声や映像の内容を読み取りません。タイトルはローカル通知、設定、録音ファイル名にのみ使用されます。"
+            "value" : "カレンダーデータはこのMacにのみ保存されます。Hearsayはミーティング音声またはカメラが使用中かどうかだけを検出し、音声や映像の内容を読み取りません。タイトルはローカル通知、設定、録音ファイル名にのみ使用されます。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "日历数据保留在这台 Mac 上。TypeWhisper 只检测会议音频或摄像头是否处于活动状态，不会读取音频或视频内容。标题仅用于本地通知、设置和录音文件名。"
+            "value" : "日历数据保留在这台 Mac 上。Hearsay 只检测会议音频或摄像头是否处于活动状态，不会读取音频或视频内容。标题仅用于本地通知、设置和录音文件名。"
           }
         }
       }
@@ -74985,25 +75303,25 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper запросит полный доступ к календарю, чтобы найти ссылки на поддерживаемые сервисы встреч в выбранных календарях. Затем приложение запросит разрешение на отправку уведомлений с напоминаниями."
+            "value" : "Hearsay запросит полный доступ к календарю, чтобы найти ссылки на поддерживаемые сервисы встреч в выбранных календарях. Затем приложение запросит разрешение на отправку уведомлений с напоминаниями."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper fordert vollständigen Kalenderzugriff an, um unterstützte Meeting-Links in ausgewählten Kalendern zu finden. Danach wird die Mitteilungsberechtigung für Hinweise angefragt."
+            "value" : "Hearsay fordert vollständigen Kalenderzugriff an, um unterstützte Meeting-Links in ausgewählten Kalendern zu finden. Danach wird die Mitteilungsberechtigung für Hinweise angefragt."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper will request full calendar access to find supported meeting links in your selected calendars. Notification permission is requested afterward for reminders."
+            "value" : "Hearsay will request full calendar access to find supported meeting links in your selected calendars. Notification permission is requested afterward for reminders."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper solicitará acceso completo al calendario para encontrar enlaces de reuniones compatibles en los calendarios que selecciones. Después se solicitará el permiso de notificaciones para los recordatorios."
+            "value" : "Hearsay solicitará acceso completo al calendario para encontrar enlaces de reuniones compatibles en los calendarios que selecciones. Después se solicitará el permiso de notificaciones para los recordatorios."
           }
         },
         "ja" : {
@@ -75015,7 +75333,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 将请求完整日历访问权限，以便在所选日历中查找支持的会议链接。之后会请求通知权限用于提醒。"
+            "value" : "Hearsay 将请求完整日历访问权限，以便在所选日历中查找支持的会议链接。之后会请求通知权限用于提醒。"
           }
         }
       }
@@ -75625,7 +75943,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Получайте напоминания о запланированной встрече или начинайте запись после того, как TypeWhisper подтвердит ваше участие."
+            "value" : "Получайте напоминания о запланированной встрече или начинайте запись после того, как Hearsay подтвердит ваше участие."
           }
         },
         "de" : {
@@ -75637,13 +75955,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Get a reminder for a scheduled meeting, or start recording after TypeWhisper confirms that you joined."
+            "value" : "Get a reminder for a scheduled meeting, or start recording after Hearsay confirms that you joined."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Recibe un recordatorio de una reunión programada o empieza a grabar después de que TypeWhisper confirme que te uniste."
+            "value" : "Recibe un recordatorio de una reunión programada o empieza a grabar después de que Hearsay confirme que te uniste."
           }
         },
         "ja" : {
@@ -75655,7 +75973,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "获取预定会议提醒，或在 TypeWhisper 确认你已加入后开始录音。"
+            "value" : "获取预定会议提醒，或在 Hearsay 确认你已加入后开始录音。"
           }
         }
       }
@@ -78306,37 +78624,37 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper запоминает правки, только если может однозначно определить, что именно было исправлено."
+            "value" : "Hearsay запоминает правки, только если может однозначно определить, что именно было исправлено."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper merkt sich nur eindeutige Änderungen und überspringt unsichere Bearbeitungen."
+            "value" : "Hearsay merkt sich nur eindeutige Änderungen und überspringt unsichere Bearbeitungen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper remembers only clear edits and skips uncertain changes."
+            "value" : "Hearsay remembers only clear edits and skips uncertain changes."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper solo recuerda los cambios claros y omite los dudosos."
+            "value" : "Hearsay solo recuerda los cambios claros y omite los dudosos."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisperは明確な修正だけを記憶し、不確かな変更はスキップします。"
+            "value" : "Hearsayは明確な修正だけを記憶し、不確かな変更はスキップします。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 仅记住明确的修改，并跳过不确定的更改。"
+            "value" : "Hearsay 仅记住明确的修改，并跳过不确定的更改。"
           }
         }
       }
@@ -78346,37 +78664,37 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сразу после вставки TypeWhisper проверяет, можно ли однозначно определить внесённое исправление."
+            "value" : "Сразу после вставки Hearsay проверяет, можно ли однозначно определить внесённое исправление."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nach dem direkten Einfügen beobachtet TypeWhisper nur, ob du den Text eindeutig korrigierst."
+            "value" : "Nach dem direkten Einfügen beobachtet Hearsay nur, ob du den Text eindeutig korrigierst."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "After direct insertion, TypeWhisper only checks whether you make a clear correction."
+            "value" : "After direct insertion, Hearsay only checks whether you make a clear correction."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Después de la inserción directa, TypeWhisper solo comprueba si haces una corrección clara."
+            "value" : "Después de la inserción directa, Hearsay solo comprueba si haces una corrección clara."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "直接挿入後、TypeWhisperは明確な修正が行われたかだけを確認します。"
+            "value" : "直接挿入後、Hearsayは明確な修正が行われたかだけを確認します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "直接插入后，TypeWhisper 只会检查你是否进行了明确的修正。"
+            "value" : "直接插入后，Hearsay 只会检查你是否进行了明确的修正。"
           }
         }
       }
@@ -78426,25 +78744,25 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper применяет запомненные исправления при следующих диктовках."
+            "value" : "Hearsay применяет запомненные исправления при следующих диктовках."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gelernte Muster helfen TypeWhisper bei zukünftigen Einfügungen."
+            "value" : "Gelernte Muster helfen Hearsay bei zukünftigen Einfügungen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Learned patterns help TypeWhisper with future insertions."
+            "value" : "Learned patterns help Hearsay with future insertions."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los patrones aprendidos ayudan a TypeWhisper en las inserciones futuras."
+            "value" : "Los patrones aprendidos ayudan a Hearsay en las inserciones futuras."
           }
         },
         "ja" : {
@@ -78456,7 +78774,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "学到的模式可帮助 TypeWhisper 改进今后的插入。"
+            "value" : "学到的模式可帮助 Hearsay 改进今后的插入。"
           }
         }
       }
@@ -80946,25 +81264,25 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Это относится к событиям, на которые больше никто не приглашён, например к личным событиям со ссылкой на звонок. TypeWhisper напомнит о событии и начнёт запись после вашего подтверждения."
+            "value" : "Это относится к событиям, на которые больше никто не приглашён, например к личным событиям со ссылкой на звонок. Hearsay напомнит о событии и начнёт запись после вашего подтверждения."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gilt für Termine, zu denen niemand sonst eingeladen ist, etwa private Termine mit Anruf-Link. TypeWhisper erinnert dich stattdessen und nimmt erst nach deiner Bestätigung auf."
+            "value" : "Gilt für Termine, zu denen niemand sonst eingeladen ist, etwa private Termine mit Anruf-Link. Hearsay erinnert dich stattdessen und nimmt erst nach deiner Bestätigung auf."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Applies to events nobody else is invited to, such as private appointments with a call link. TypeWhisper reminds you instead and records only after you confirm."
+            "value" : "Applies to events nobody else is invited to, such as private appointments with a call link. Hearsay reminds you instead and records only after you confirm."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se aplica a eventos a los que no hay nadie más invitado, como citas privadas con un enlace de llamada. TypeWhisper te avisa en su lugar y solo graba después de que lo confirmes."
+            "value" : "Se aplica a eventos a los que no hay nadie más invitado, como citas privadas con un enlace de llamada. Hearsay te avisa en su lugar y solo graba después de que lo confirmes."
           }
         },
         "ja" : {
@@ -80976,7 +81294,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "适用于没有邀请其他人的日历事件，例如带通话链接的私人日程。TypeWhisper 会改为提醒你，并在你确认后才开始录音。"
+            "value" : "适用于没有邀请其他人的日历事件，例如带通话链接的私人日程。Hearsay 会改为提醒你，并在你确认后才开始录音。"
           }
         }
       }
@@ -80986,25 +81304,25 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите приложения для встреч, которые TypeWhisper может распознавать по событиям календаря."
+            "value" : "Выберите приложения для встреч, которые Hearsay может распознавать по событиям календаря."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle die Meeting-Apps, für die TypeWhisper Termine erkennen darf."
+            "value" : "Wähle die Meeting-Apps, für die Hearsay Termine erkennen darf."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose the meeting apps TypeWhisper may recognize from calendar events."
+            "value" : "Choose the meeting apps Hearsay may recognize from calendar events."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige las apps de reuniones que TypeWhisper puede reconocer en los eventos del calendario."
+            "value" : "Elige las apps de reuniones que Hearsay puede reconocer en los eventos del calendario."
           }
         },
         "ja" : {
@@ -81016,7 +81334,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择 TypeWhisper 可从日历事件中识别的会议应用。"
+            "value" : "选择 Hearsay 可从日历事件中识别的会议应用。"
           }
         }
       }
@@ -81856,7 +82174,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper отслеживает звуковую активность приложений для встреч и адреса страниц встреч, в том числе в фоновых вкладках. Запись начинается, только если удалось однозначно определить встречу в браузере."
+            "value" : "Hearsay отслеживает звуковую активность приложений для встреч и адреса страниц встреч, в том числе в фоновых вкладках. Запись начинается, только если удалось однозначно определить встречу в браузере."
           }
         },
         "de" : {
@@ -84505,28 +84823,34 @@
     },
     "Not available in this edition because TypeWhisper cannot keep Enter from reaching the app. Dictations are inserted without pressing Enter." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not available in this edition because Hearsay cannot keep Enter from reaching the app. Dictations are inserted without pressing Enter."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Недоступно в этой редакции, поскольку TypeWhisper не может предотвратить передачу Enter приложению. Текст диктовки вставляется без нажатия Enter."
+            "value" : "Недоступно в этой редакции, поскольку Hearsay не может предотвратить передачу Enter приложению. Текст диктовки вставляется без нажатия Enter."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No disponible en esta edición porque TypeWhisper no puede evitar que Intro llegue a la app. Los dictados se insertan sin presionar Intro."
+            "value" : "No disponible en esta edición porque Hearsay no puede evitar que Intro llegue a la app. Los dictados se insertan sin presionar Intro."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper が Enter キーをアプリに届かないようにできないため、このエディションでは利用できません。ディクテーションは Enter キーを押さずに挿入されます。"
+            "value" : "Hearsay が Enter キーをアプリに届かないようにできないため、このエディションでは利用できません。ディクテーションは Enter キーを押さずに挿入されます。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此版本不可用，因为 TypeWhisper 无法阻止 Enter 键传递到应用。听写内容会直接插入，不会按下 Enter 键。"
+            "value" : "此版本不可用，因为 Hearsay 无法阻止 Enter 键传递到应用。听写内容会直接插入，不会按下 Enter 键。"
           }
         }
       }
@@ -84620,7 +84944,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешите TypeWhisper доступ в разделе «Системные настройки» → «Конфиденциальность и безопасность» → «Универсальный доступ»."
+            "value" : "Разрешите Hearsay доступ в разделе «Системные настройки» → «Конфиденциальность и безопасность» → «Универсальный доступ»."
           }
         },
         "es" : {
@@ -84648,7 +84972,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешите TypeWhisper доступ в разделе «Системные настройки» → «Конфиденциальность и безопасность» → «Управление устройством и доступ к данным»."
+            "value" : "Разрешите Hearsay доступ в разделе «Системные настройки» → «Конфиденциальность и безопасность» → «Управление устройством и доступ к данным»."
           }
         },
         "es" : {
@@ -85429,28 +85753,34 @@
     },
     "Some TypeWhisper data could not be deleted" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Some Hearsay data could not be deleted"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не удалось удалить некоторые данные TypeWhisper"
+            "value" : "Не удалось удалить некоторые данные Hearsay"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudieron eliminar algunos datos de TypeWhisper"
+            "value" : "No se pudieron eliminar algunos datos de Hearsay"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一部の TypeWhisper データを削除できませんでした"
+            "value" : "一部の Hearsay データを削除できませんでした"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "部分 TypeWhisper 数据无法删除"
+            "value" : "部分 Hearsay 数据无法删除"
           }
         }
       }
@@ -85793,28 +86123,34 @@
     },
     "Enter submission is unavailable. Check the Device Control and Data Access permission and restart TypeWhisper, or choose another Enter option." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter submission is unavailable. Check the Device Control and Data Access permission and restart Hearsay, or choose another Enter option."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправка по Enter недоступна. Проверьте разрешение в разделе «Управление устройством и доступ к данным» и перезапустите TypeWhisper или выберите другое действие клавиши Enter."
+            "value" : "Отправка по Enter недоступна. Проверьте разрешение в разделе «Управление устройством и доступ к данным» и перезапустите Hearsay или выберите другое действие клавиши Enter."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El envío con Intro no está disponible. Revisa el permiso de Control de dispositivos y acceso a datos y reinicia TypeWhisper, o elige otra opción de Intro."
+            "value" : "El envío con Intro no está disponible. Revisa el permiso de Control de dispositivos y acceso a datos y reinicia Hearsay, o elige otra opción de Intro."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enter キーで送信できません。「デバイスの制御とデータへのアクセス」の権限を確認して TypeWhisper を再起動するか、別の Enter オプションを選択してください。"
+            "value" : "Enter キーで送信できません。「デバイスの制御とデータへのアクセス」の権限を確認して Hearsay を再起動するか、別の Enter オプションを選択してください。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法使用 Enter 发送。请检查“设备控制和数据访问”权限并重启 TypeWhisper，或选择其他 Enter 选项。"
+            "value" : "无法使用 Enter 发送。请检查“设备控制和数据访问”权限并重启 Hearsay，或选择其他 Enter 选项。"
           }
         }
       }
@@ -85961,56 +86297,68 @@
     },
     "A browser extension has connected to TypeWhisper. It reports the active website, so website workflows match the page you are on." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A browser extension has connected to Hearsay. It reports the active website, so website workflows match the page you are on."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Расширение браузера подключилось к TypeWhisper. Оно передаёт адрес открытой страницы, чтобы приложение могло подобрать подходящий сценарий."
+            "value" : "Расширение браузера подключилось к Hearsay. Оно передаёт адрес открытой страницы, чтобы приложение могло подобрать подходящий сценарий."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Una extensión del navegador se conectó a TypeWhisper. Indica el sitio web activo para que los flujos de trabajo de sitios web coincidan con la página en la que estás."
+            "value" : "Una extensión del navegador se conectó a Hearsay. Indica el sitio web activo para que los flujos de trabajo de sitios web coincidan con la página en la que estás."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ブラウザ拡張機能が TypeWhisper に接続しました。アクティブな Web サイトを通知するため、Web サイトのワークフローが表示中のページに一致します。"
+            "value" : "ブラウザ拡張機能が Hearsay に接続しました。アクティブな Web サイトを通知するため、Web サイトのワークフローが表示中のページに一致します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "有浏览器扩展已连接到 TypeWhisper。它会报告当前网站，使网站工作流与你所在的页面匹配。"
+            "value" : "有浏览器扩展已连接到 Hearsay。它会报告当前网站，使网站工作流与你所在的页面匹配。"
           }
         }
       }
     },
     "Dictate into text fields in Chrome and Firefox. In this edition, website workflows need the extension, because TypeWhisper cannot read browser addresses itself. Requires the API server to be running." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictate into text fields in Chrome and Firefox. In this edition, website workflows need the extension, because Hearsay cannot read browser addresses itself. Requires the API server to be running."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Диктуйте в текстовых полях Chrome и Firefox. В этой редакции для сценариев веб-сайтов требуется расширение, поскольку TypeWhisper не может самостоятельно читать адреса браузера. Необходим запущенный сервер API."
+            "value" : "Диктуйте в текстовых полях Chrome и Firefox. В этой редакции для сценариев веб-сайтов требуется расширение, поскольку Hearsay не может самостоятельно читать адреса браузера. Необходим запущенный сервер API."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dicta en campos de texto de Chrome y Firefox. En esta edición, los flujos de trabajo de sitios web necesitan la extensión, porque TypeWhisper no puede leer por sí mismo las direcciones del navegador. Requiere que el servidor API esté en ejecución."
+            "value" : "Dicta en campos de texto de Chrome y Firefox. En esta edición, los flujos de trabajo de sitios web necesitan la extensión, porque Hearsay no puede leer por sí mismo las direcciones del navegador. Requiere que el servidor API esté en ejecución."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chrome と Firefox のテキストフィールドに音声入力できます。このエディションでは TypeWhisper がブラウザのアドレスを自分で読み取れないため、Web サイトのワークフローには拡張機能が必要です。API サーバーの実行が必要です。"
+            "value" : "Chrome と Firefox のテキストフィールドに音声入力できます。このエディションでは Hearsay がブラウザのアドレスを自分で読み取れないため、Web サイトのワークフローには拡張機能が必要です。API サーバーの実行が必要です。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Chrome 和 Firefox 的文本框中听写。在此版本中，网站工作流需要该扩展，因为 TypeWhisper 无法自行读取浏览器地址。需要运行 API 服务器。"
+            "value" : "在 Chrome 和 Firefox 的文本框中听写。在此版本中，网站工作流需要该扩展，因为 Hearsay 无法自行读取浏览器地址。需要运行 API 服务器。"
           }
         }
       }
@@ -86020,7 +86368,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Диктуйте в текстовых полях Chrome и Firefox. TypeWhisper подберёт сценарий для открытой страницы. Для работы расширения запустите сервер API."
+            "value" : "Диктуйте в текстовых полях Chrome и Firefox. Hearsay подберёт сценарий для открытой страницы. Для работы расширения запустите сервер API."
           }
         },
         "es" : {
@@ -86185,28 +86533,34 @@
     },
     "Export creates a ZIP archive with everything TypeWhisper stores on this Mac: history with saved audio, dictionary, snippets, workflows, profiles, plugin data, logs, all preferences and an importable settings backup. API keys, license activations, downloaded and imported models and installed plugins are not included. Delete removes all of this data from this Mac, including API keys and downloaded and imported models, and quits TypeWhisper." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export creates a ZIP archive with everything Hearsay stores on this Mac: history with saved audio, dictionary, snippets, workflows, profiles, plugin data, logs, all preferences and an importable settings backup. API keys, license activations, downloaded and imported models and installed plugins are not included. Delete removes all of this data from this Mac, including API keys and downloaded and imported models, and quits Hearsay."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper создаёт ZIP-архив с историей и сохранённым аудио, словарём, сниппетами, сценариями, профилями, данными плагинов, журналами, всеми настройками и резервной копией настроек для импорта. Ключи API, активации лицензий, скачанные и импортированные модели и установленные плагины в архив не входят. При удалении данных TypeWhisper также удаляет ключи API и скачанные и импортированные модели с этого Mac и завершает работу."
+            "value" : "Hearsay создаёт ZIP-архив с историей и сохранённым аудио, словарём, сниппетами, сценариями, профилями, данными плагинов, журналами, всеми настройками и резервной копией настроек для импорта. Ключи API, активации лицензий, скачанные и импортированные модели и установленные плагины в архив не входят. При удалении данных Hearsay также удаляет ключи API и скачанные и импортированные модели с этого Mac и завершает работу."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La exportación crea un archivo ZIP con todo lo que TypeWhisper guarda en este Mac: el historial con el audio guardado, el diccionario, los fragmentos, los flujos de trabajo, los perfiles, los datos de los plugins, los registros, todas las preferencias y una copia de seguridad de ajustes que se puede importar. No se incluyen las claves de API, las activaciones de licencia, los modelos descargados e importados ni los plugins instalados. Eliminar quita todos estos datos de este Mac, incluidas las claves de API y los modelos descargados e importados, y cierra TypeWhisper."
+            "value" : "La exportación crea un archivo ZIP con todo lo que Hearsay guarda en este Mac: el historial con el audio guardado, el diccionario, los fragmentos, los flujos de trabajo, los perfiles, los datos de los plugins, los registros, todas las preferencias y una copia de seguridad de ajustes que se puede importar. No se incluyen las claves de API, las activaciones de licencia, los modelos descargados e importados ni los plugins instalados. Eliminar quita todos estos datos de este Mac, incluidas las claves de API y los modelos descargados e importados, y cierra Hearsay."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "書き出しでは、TypeWhisper がこの Mac に保存しているすべてのデータを ZIP アーカイブにまとめます：保存された音声を含む履歴、辞書、スニペット、ワークフロー、プロファイル、プラグインデータ、ログ、すべての環境設定、読み込み可能な設定バックアップ。API キー、ライセンスのアクティベーション、ダウンロード済みおよび読み込み済みのモデル、インストール済みのプラグインは含まれません。削除すると、API キーやダウンロード済みおよび読み込み済みのモデルを含むこれらすべてのデータがこの Mac から削除され、TypeWhisper が終了します。"
+            "value" : "書き出しでは、Hearsay がこの Mac に保存しているすべてのデータを ZIP アーカイブにまとめます：保存された音声を含む履歴、辞書、スニペット、ワークフロー、プロファイル、プラグインデータ、ログ、すべての環境設定、読み込み可能な設定バックアップ。API キー、ライセンスのアクティベーション、ダウンロード済みおよび読み込み済みのモデル、インストール済みのプラグインは含まれません。削除すると、API キーやダウンロード済みおよび読み込み済みのモデルを含むこれらすべてのデータがこの Mac から削除され、Hearsay が終了します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "导出会创建一个 ZIP 归档，包含 TypeWhisper 在这台 Mac 上存储的所有内容：带有已保存音频的历史记录、词典、快捷短语、工作流、配置文件、插件数据、日志、所有偏好设置以及可导入的设置备份。不包括 API 密钥、许可证激活、已下载和已导入的模型以及已安装的插件。删除会从这台 Mac 上移除所有这些数据（包括 API 密钥以及已下载和已导入的模型），并退出 TypeWhisper。"
+            "value" : "导出会创建一个 ZIP 归档，包含 Hearsay 在这台 Mac 上存储的所有内容：带有已保存音频的历史记录、词典、快捷短语、工作流、配置文件、插件数据、日志、所有偏好设置以及可导入的设置备份。不包括 API 密钥、许可证激活、已下载和已导入的模型以及已安装的插件。删除会从这台 Mac 上移除所有这些数据（包括 API 密钥以及已下载和已导入的模型），并退出 Hearsay。"
           }
         }
       }
@@ -86269,28 +86623,34 @@
     },
     "TypeWhisper deletes its history and audio, dictionary, snippets, workflows, profiles, settings, plugins, downloaded and imported models, API keys and license activation on this Mac, then quits. Imported models are not part of the data export. Data in iCloud, a cloud sync folder, on other devices and recordings saved by the recorder stay untouched. This cannot be undone." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay deletes its history and audio, dictionary, snippets, workflows, profiles, settings, plugins, downloaded and imported models, API keys and license activation on this Mac, then quits. Imported models are not part of the data export. Data in iCloud, a cloud sync folder, on other devices and recordings saved by the recorder stay untouched. This cannot be undone."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper удалит историю и аудио, словарь, сниппеты, сценарии, профили, настройки, плагины, скачанные и импортированные модели, ключи API и активацию лицензии на этом Mac, после чего завершит работу. Импортированные модели не включаются в экспорт данных. Данные в iCloud, облачной папке синхронизации и на других устройствах, а также файлы, сохранённые в разделе «Запись», останутся доступны. Это действие нельзя отменить."
+            "value" : "Hearsay удалит историю и аудио, словарь, сниппеты, сценарии, профили, настройки, плагины, скачанные и импортированные модели, ключи API и активацию лицензии на этом Mac, после чего завершит работу. Импортированные модели не включаются в экспорт данных. Данные в iCloud, облачной папке синхронизации и на других устройствах, а также файлы, сохранённые в разделе «Запись», останутся доступны. Это действие нельзя отменить."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper elimina de este Mac su historial y audio, el diccionario, los fragmentos, los flujos de trabajo, los perfiles, los ajustes, los plugins, los modelos descargados e importados, las claves de API y la activación de la licencia, y luego se cierra. Los modelos importados no forman parte de la exportación de datos. Los datos de iCloud, de una carpeta de sincronización en la nube y de otros dispositivos, y las grabaciones guardadas por la grabadora, no se modifican. Esta acción no se puede deshacer."
+            "value" : "Hearsay elimina de este Mac su historial y audio, el diccionario, los fragmentos, los flujos de trabajo, los perfiles, los ajustes, los plugins, los modelos descargados e importados, las claves de API y la activación de la licencia, y luego se cierra. Los modelos importados no forman parte de la exportación de datos. Los datos de iCloud, de una carpeta de sincronización en la nube y de otros dispositivos, y las grabaciones guardadas por la grabadora, no se modifican. Esta acción no se puede deshacer."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper は、この Mac 上の履歴と音声、辞書、スニペット、ワークフロー、プロファイル、設定、プラグイン、ダウンロード済みおよび読み込み済みのモデル、API キー、ライセンスのアクティベーションを削除してから終了します。読み込み済みのモデルはデータの書き出しに含まれません。iCloud、クラウド同期フォルダ、他のデバイス上のデータ、およびレコーダーで保存した録音はそのまま残ります。この操作は取り消せません。"
+            "value" : "Hearsay は、この Mac 上の履歴と音声、辞書、スニペット、ワークフロー、プロファイル、設定、プラグイン、ダウンロード済みおよび読み込み済みのモデル、API キー、ライセンスのアクティベーションを削除してから終了します。読み込み済みのモデルはデータの書き出しに含まれません。iCloud、クラウド同期フォルダ、他のデバイス上のデータ、およびレコーダーで保存した録音はそのまま残ります。この操作は取り消せません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 会删除这台 Mac 上的历史记录和音频、词典、快捷短语、工作流、配置文件、设置、插件、已下载和已导入的模型、API 密钥以及许可证激活，然后退出。已导入的模型不包含在数据导出中。iCloud、云同步文件夹、其他设备上的数据以及录音器保存的录音不受影响。此操作无法撤销。"
+            "value" : "Hearsay 会删除这台 Mac 上的历史记录和音频、词典、快捷短语、工作流、配置文件、设置、插件、已下载和已导入的模型、API 密钥以及许可证激活，然后退出。已导入的模型不包含在数据导出中。iCloud、云同步文件夹、其他设备上的数据以及录音器保存的录音不受影响。此操作无法撤销。"
           }
         }
       }
@@ -86300,7 +86660,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "«Два нажатия» — нажмите Esc дважды. «Одно нажатие» — нажмите Esc один раз. В обоих случаях уведомление об отмене появляется на 1,5 секунды. «Сразу» — одно нажатие без уведомления. Если отмена отключена, Esc не прерывает работу TypeWhisper. Настройка действует во время записи и обработки. Esc всегда передаётся активному приложению. Чтобы Esc работала в других приложениях, нужен доступ в разделе «Мониторинг ввода»."
+            "value" : "«Два нажатия» — нажмите Esc дважды. «Одно нажатие» — нажмите Esc один раз. В обоих случаях уведомление об отмене появляется на 1,5 секунды. «Сразу» — одно нажатие без уведомления. Если отмена отключена, Esc не прерывает работу Hearsay. Настройка действует во время записи и обработки. Esc всегда передаётся активному приложению. Чтобы Esc работала в других приложениях, нужен доступ в разделе «Мониторинг ввода»."
           }
         },
         "es" : {
@@ -87753,28 +88113,34 @@
     },
     "TypeWhisper will record three editable example sentences and inspect only the raw transcription. Nothing is saved until you confirm the review." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay will record three editable example sentences and inspect only the raw transcription. Nothing is saved until you confirm the review."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper запишет три предложения, которые можно отредактировать, и проверит исходные расшифровки. До подтверждения ничего не сохраняется."
+            "value" : "Hearsay запишет три предложения, которые можно отредактировать, и проверит исходные расшифровки. До подтверждения ничего не сохраняется."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper grabará tres frases de ejemplo editables y solo examinará la transcripción sin procesar. No se guarda nada hasta que confirmes la revisión."
+            "value" : "Hearsay grabará tres frases de ejemplo editables y solo examinará la transcripción sin procesar. No se guarda nada hasta que confirmes la revisión."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper は編集可能な例文を3つ録音し、未処理の文字起こしのみを確認します。確認を承認するまで何も保存されません。"
+            "value" : "Hearsay は編集可能な例文を3つ録音し、未処理の文字起こしのみを確認します。確認を承認するまで何も保存されません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 将录制三个可编辑的例句，并且只检查原始转录。在你确认审核之前不会保存任何内容。"
+            "value" : "Hearsay 将录制三个可编辑的例句，并且只检查原始转录。在你确认审核之前不会保存任何内容。"
           }
         }
       }
@@ -90693,28 +91059,34 @@
     },
     "If this Mac stays invisible, allow TypeWhisper under Local Network in Privacy & Security." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If this Mac stays invisible, allow Hearsay under Local Network in Privacy & Security."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Если Mac не появляется в списке, разрешите TypeWhisper доступ в разделе «Системные настройки» → «Конфиденциальность и безопасность» → «Локальная сеть»."
+            "value" : "Если Mac не появляется в списке, разрешите Hearsay доступ в разделе «Системные настройки» → «Конфиденциальность и безопасность» → «Локальная сеть»."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si este Mac sigue sin aparecer, permite TypeWhisper en Red local, dentro de Privacidad y seguridad."
+            "value" : "Si este Mac sigue sin aparecer, permite Hearsay en Red local, dentro de Privacidad y seguridad."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この Mac が表示されないままの場合は、「プライバシーとセキュリティ」の「ローカルネットワーク」で TypeWhisper を許可してください。"
+            "value" : "この Mac が表示されないままの場合は、「プライバシーとセキュリティ」の「ローカルネットワーク」で Hearsay を許可してください。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "如果这台 Mac 一直不可见，请在“隐私与安全性”的“本地网络”中允许 TypeWhisper。"
+            "value" : "如果这台 Mac 一直不可见，请在“隐私与安全性”的“本地网络”中允许 Hearsay。"
           }
         }
       }
@@ -91785,112 +92157,136 @@
     },
     "Did you turn on TypeWhisper?" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Did you turn on Hearsay?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вы разрешили доступ для TypeWhisper?"
+            "value" : "Вы разрешили доступ для Hearsay?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Activaste TypeWhisper?"
+            "value" : "¿Activaste Hearsay?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper をオンにしましたか？"
+            "value" : "Hearsay をオンにしましたか？"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你已开启 TypeWhisper 吗？"
+            "value" : "你已开启 Hearsay 吗？"
           }
         }
       }
     },
     "macOS applies the permission after TypeWhisper restarts." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS applies the permission after Hearsay restarts."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS применяет разрешение после перезапуска TypeWhisper."
+            "value" : "macOS применяет разрешение после перезапуска Hearsay."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS aplica el permiso después de reiniciar TypeWhisper."
+            "value" : "macOS aplica el permiso después de reiniciar Hearsay."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS は TypeWhisper の再起動後に権限を適用します。"
+            "value" : "macOS は Hearsay の再起動後に権限を適用します。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS 会在 TypeWhisper 重新启动后应用该权限。"
+            "value" : "macOS 会在 Hearsay 重新启动后应用该权限。"
           }
         }
       }
     },
     "Restart TypeWhisper" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart Hearsay"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Перезапустить TypeWhisper"
+            "value" : "Перезапустить Hearsay"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reiniciar TypeWhisper"
+            "value" : "Reiniciar Hearsay"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper を再起動"
+            "value" : "Hearsay を再起動"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "重新启动 TypeWhisper"
+            "value" : "重新启动 Hearsay"
           }
         }
       }
     },
     "Turned it on? Restart TypeWhisper to finish." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turned it on? Restart Hearsay to finish."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "После предоставления доступа перезапустите TypeWhisper, чтобы завершить настройку."
+            "value" : "После предоставления доступа перезапустите Hearsay, чтобы завершить настройку."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Ya lo activaste? Reinicia TypeWhisper para terminar."
+            "value" : "¿Ya lo activaste? Reinicia Hearsay para terminar."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "オンにしましたか？TypeWhisper を再起動して完了してください。"
+            "value" : "オンにしましたか？Hearsay を再起動して完了してください。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已开启？重新启动 TypeWhisper 以完成设置。"
+            "value" : "已开启？重新启动 Hearsay 以完成设置。"
           }
         }
       }
@@ -92593,34 +92989,40 @@
     },
     "TypeWhisper adds the names in your contacts to the dictionary as terms, so dictation spells them right. Names that are already in the dictionary stay as they are." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay adds the names in your contacts to the dictionary as terms, so dictation spells them right. Names that are already in the dictionary stay as they are."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper добавляет имена из контактов в словарь как термины, чтобы правильно писать их при диктовке. Уже добавленные имена остаются в словаре."
+            "value" : "Hearsay добавляет имена из контактов в словарь как термины, чтобы правильно писать их при диктовке. Уже добавленные имена остаются в словаре."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper übernimmt die Namen aus deinen Kontakten als Begriffe ins Wörterbuch, damit das Diktat sie richtig schreibt. Namen, die schon im Wörterbuch stehen, bleiben unverändert."
+            "value" : "Hearsay übernimmt die Namen aus deinen Kontakten als Begriffe ins Wörterbuch, damit das Diktat sie richtig schreibt. Namen, die schon im Wörterbuch stehen, bleiben unverändert."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper añade los nombres de tus contactos al diccionario como términos para que el dictado los escriba bien. Los nombres que ya están en el diccionario no cambian."
+            "value" : "Hearsay añade los nombres de tus contactos al diccionario como términos para que el dictado los escriba bien. Los nombres que ya están en el diccionario no cambian."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper は連絡先の名前を用語として辞書に追加し、音声入力で正しく表記されるようにします。すでに辞書にある名前は変更されません。"
+            "value" : "Hearsay は連絡先の名前を用語として辞書に追加し、音声入力で正しく表記されるようにします。すでに辞書にある名前は変更されません。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 会将通讯录中的姓名作为术语添加到词典，让听写正确拼写这些姓名。词典中已有的姓名保持不变。"
+            "value" : "Hearsay 会将通讯录中的姓名作为术语添加到词典，让听写正确拼写这些姓名。词典中已有的姓名保持不变。"
           }
         }
       }
@@ -92695,34 +93097,40 @@
     },
     "Update names when TypeWhisper starts" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update names when Hearsay starts"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Обновлять имена при запуске TypeWhisper"
+            "value" : "Обновлять имена при запуске Hearsay"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Namen beim Start von TypeWhisper aktualisieren"
+            "value" : "Namen beim Start von Hearsay aktualisieren"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Actualizar los nombres al iniciar TypeWhisper"
+            "value" : "Actualizar los nombres al iniciar Hearsay"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper の起動時に名前を更新"
+            "value" : "Hearsay の起動時に名前を更新"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 TypeWhisper 启动时更新姓名"
+            "value" : "在 Hearsay 启动时更新姓名"
           }
         }
       }
@@ -92865,34 +93273,40 @@
     },
     "Names you edited stay in the dictionary, and your contacts do not change. With sync on, the names are also removed from your other devices. Updating names when TypeWhisper starts turns off." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Names you edited stay in the dictionary, and your contacts do not change. With sync on, the names are also removed from your other devices. Updating names when Hearsay starts turns off."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Изменённые вами имена остаются в словаре, а контакты не меняются. При включённой синхронизации имена также удаляются с других устройств. Обновление имён при запуске TypeWhisper отключается."
+            "value" : "Изменённые вами имена остаются в словаре, а контакты не меняются. При включённой синхронизации имена также удаляются с других устройств. Обновление имён при запуске Hearsay отключается."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Namen, die du bearbeitet hast, bleiben im Wörterbuch, und deine Kontakte ändern sich nicht. Mit Sync werden die Namen auch auf deinen anderen Geräten entfernt. Das Aktualisieren beim Start von TypeWhisper wird ausgeschaltet."
+            "value" : "Namen, die du bearbeitet hast, bleiben im Wörterbuch, und deine Kontakte ändern sich nicht. Mit Sync werden die Namen auch auf deinen anderen Geräten entfernt. Das Aktualisieren beim Start von Hearsay wird ausgeschaltet."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los nombres que editaste se quedan en el diccionario y tus contactos no cambian. Con la sincronización activada, los nombres también se eliminan de tus otros dispositivos. La actualización al iniciar TypeWhisper se desactiva."
+            "value" : "Los nombres que editaste se quedan en el diccionario y tus contactos no cambian. Con la sincronización activada, los nombres también se eliminan de tus otros dispositivos. La actualización al iniciar Hearsay se desactiva."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "編集した名前は辞書に残り、連絡先は変更されません。同期がオンの場合は、ほかのデバイスからも名前が削除されます。TypeWhisper の起動時に名前を更新する設定はオフになります。"
+            "value" : "編集した名前は辞書に残り、連絡先は変更されません。同期がオンの場合は、ほかのデバイスからも名前が削除されます。Hearsay の起動時に名前を更新する設定はオフになります。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你编辑过的姓名会保留在词典中，通讯录不会改变。开启同步时，这些姓名也会从你的其他设备中移除。“在 TypeWhisper 启动时更新姓名”将关闭。"
+            "value" : "你编辑过的姓名会保留在词典中，通讯录不会改变。开启同步时，这些姓名也会从你的其他设备中移除。“在 Hearsay 启动时更新姓名”将关闭。"
           }
         }
       }
@@ -92933,34 +93347,40 @@
     },
     "TypeWhisper is not allowed to read your contacts. You can allow it in System Settings > Privacy & Security > Contacts." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay is not allowed to read your contacts. You can allow it in System Settings > Privacy & Security > Contacts."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "У TypeWhisper нет доступа к контактам. Разрешите доступ в разделе «Системные настройки» → «Конфиденциальность и безопасность» → «Контакты»."
+            "value" : "У Hearsay нет доступа к контактам. Разрешите доступ в разделе «Системные настройки» → «Конфиденциальность и безопасность» → «Контакты»."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper darf deine Kontakte nicht lesen. Du kannst es unter Systemeinstellungen > Datenschutz & Sicherheit > Kontakte erlauben."
+            "value" : "Hearsay darf deine Kontakte nicht lesen. Du kannst es unter Systemeinstellungen > Datenschutz & Sicherheit > Kontakte erlauben."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper no tiene permiso para leer tus contactos. Puedes permitirlo en Ajustes del Sistema > Privacidad y seguridad > Contactos."
+            "value" : "Hearsay no tiene permiso para leer tus contactos. Puedes permitirlo en Ajustes del Sistema > Privacidad y seguridad > Contactos."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper には連絡先を読み取る許可がありません。システム設定 > プライバシーとセキュリティ > 連絡先 で許可できます。"
+            "value" : "Hearsay には連絡先を読み取る許可がありません。システム設定 > プライバシーとセキュリティ > 連絡先 で許可できます。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 无权读取你的通讯录。你可以在“系统设置”>“隐私与安全性”>“通讯录”中允许。"
+            "value" : "Hearsay 无权读取你的通讯录。你可以在“系统设置”>“隐私与安全性”>“通讯录”中允许。"
           }
         }
       }
@@ -93069,34 +93489,40 @@
     },
     "TypeWhisper could not read your contacts." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearsay could not read your contacts."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper не удалось прочитать ваши контакты."
+            "value" : "Hearsay не удалось прочитать ваши контакты."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper konnte deine Kontakte nicht lesen."
+            "value" : "Hearsay konnte deine Kontakte nicht lesen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper no pudo leer tus contactos."
+            "value" : "Hearsay no pudo leer tus contactos."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper は連絡先を読み取れませんでした。"
+            "value" : "Hearsay は連絡先を読み取れませんでした。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TypeWhisper 无法读取你的通讯录。"
+            "value" : "Hearsay 无法读取你的通讯录。"
           }
         }
       }

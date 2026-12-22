@@ -53,10 +53,19 @@ final class AccessibilityPermissionPaneTests: XCTestCase {
         )
         XCTAssertEqual(
             AppProtectionOverride.notAllowedMessage(appName: "Stickies"),
-            "Copied to clipboard. Press \u{2318}V to paste, or allow TypeWhisper to control Stickies under \u{201C}System & App Protection Override\u{201D} to paste automatically."
+            "Copied to clipboard. Press \u{2318}V to paste, or allow Hearsay to control Stickies under \u{201C}System & App Protection Override\u{201D} to paste automatically."
         )
     }
 #endif
+
+    func testForkBrandingRenamesTheAppButKeepsWhatBelongsToUpstream() {
+        XCTAssertEqual(ForkBranding.apply(to: "Restart TypeWhisper", english: "Restart TypeWhisper"), "Restart Hearsay")
+        XCTAssertEqual(ForkBranding.apply(to: "TypeWhisper neu starten", english: "Restart TypeWhisper"), "Hearsay neu starten")
+        XCTAssertEqual(
+            ForkBranding.apply(to: "Benötigt TypeWhisper Premium.", english: "Requires TypeWhisper Premium."),
+            "Benötigt TypeWhisper Premium."
+        )
+    }
 
     func testTextSelectsVariantForOSVersion() {
         XCTAssertEqual(
@@ -88,7 +97,7 @@ final class AccessibilityPermissionPaneTests: XCTestCase {
         UserDefaults.standard.set("en", forKey: UserDefaultsKeys.preferredAppLanguage)
         XCTAssertEqual(
             AccessibilityPermissionPane.manualPasteMessage(osVersion: macOS27),
-            "Copied to clipboard. Press ⌘V to paste, or allow TypeWhisper under \u{201C}Device Control and Data Access\u{201D} to paste automatically."
+            "Copied to clipboard. Press ⌘V to paste, or allow Hearsay under \u{201C}Device Control and Data Access\u{201D} to paste automatically."
         )
 
         UserDefaults.standard.set("de", forKey: UserDefaultsKeys.preferredAppLanguage)

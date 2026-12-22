@@ -177,49 +177,84 @@ private struct WhatsNewButton: View {
     }
 }
 
-/// The TypeWhisper waveform logo, drawn as five live capsule bars.
-///
-/// At rest the bars reproduce the app icon's static silhouette
-/// (short / mid / tall / mid / short). When `isActive` is true the bars
-/// animate like a voice spectrum, each oscillating on its own phase.
-struct WaveformLogoView: View {
-    /// Drives the live spectrum motion; bars settle into the static logo shape when false.
-    var isActive: Bool
+/// The two opening quotation marks of the Hearsay logo, one per speaker.
+/// The app icon uses the same outline.
+enum HearsayMark {
+    static let colors = [
+        Color(red: 1, green: 122.0 / 255.0, blue: 89.0 / 255.0), // #FF7A59
+        Color(red: 1, green: 233.0 / 255.0, blue: 208.0 / 255.0), // #FFE9D0
+    ]
 
-    // Geometry sampled from the app icon (512px canvas): bar width 12.1%,
-    // gap 6.6%, and these resting height fractions.
-    private let barColor = Color(red: 0, green: 120.0 / 255.0, blue: 215.0 / 255.0) // #0078D7
-    private let restHeights: [CGFloat] = [0.371, 0.621, 0.871, 0.621, 0.371]
-    private let phases: [Double] = [0.0, 2.1, 4.0, 0.9, 3.1]
+    /// The outline of one mark (0 or 1) in a square with y growing downwards.
+    static func quotePath(_ index: Int, in square: CGRect) -> CGPath {
+        let radius = square.width * 0.225
+        let center = CGPoint(
+            x: square.minX + square.width * (index == 0 ? 0.225 : 0.775),
+            y: square.minY + square.height * 0.655
+        )
+        func point(_ x: CGFloat, _ y: CGFloat) -> CGPoint {
+            CGPoint(x: center.x + x * radius, y: center.y + y * radius)
+        }
+        // Bezier handle length for a quarter circle.
+        let k: CGFloat = 0.5523
+
+        let path = CGMutablePath()
+        path.move(to: point(-1, 0))
+        path.addCurve(to: point(0.62, -2.35), control1: point(-1, -1.25), control2: point(-0.35, -2.1))
+        path.addLine(to: point(0.9, -1.8))
+        path.addCurve(to: point(0, -1), control1: point(0.35, -1.65), control2: point(0.02, -1.4))
+        path.addCurve(to: point(1, 0), control1: point(k, -1), control2: point(1, -k))
+        path.addCurve(to: point(0, 1), control1: point(1, k), control2: point(k, 1))
+        path.addCurve(to: point(-1, 0), control1: point(-k, 1), control2: point(-1, k))
+        path.closeSubpath()
+        return path
+    }
+}
+
+/// The Hearsay logo: the app icon's tile with its two quotation marks. The type keeps its
+/// upstream name so that the places showing it merge unchanged.
+///
+/// When `isActive` is true the marks take turns moving, like two people talking.
+struct WaveformLogoView: View {
+    var isActive: Bool
 
     var body: some View {
         GeometryReader { geo in
-            let width = geo.size.width
-            let height = geo.size.height
-            let barWidth = width * 0.121
-            let spacing = width * 0.066
+            let side = min(geo.size.width, geo.size.height)
+            let markSide = side * 0.62
+            let square = CGRect(x: 0, y: 0, width: markSide, height: markSide)
 
             TimelineView(.animation(paused: !isActive)) { timeline in
                 let time = timeline.date.timeIntervalSinceReferenceDate
-                HStack(spacing: spacing) {
-                    ForEach(restHeights.indices, id: \.self) { index in
-                        Capsule(style: .continuous)
-                            .fill(barColor)
-                            .frame(width: barWidth, height: barHeight(index, time: time, full: height))
+                ZStack {
+                    RoundedRectangle(cornerRadius: side * 0.225, style: .continuous)
+                        .fill(LinearGradient(
+                            colors: [
+                                Color(red: 46.0 / 255.0, green: 53.0 / 255.0, blue: 99.0 / 255.0), // #2E3563
+                                Color(red: 23.0 / 255.0, green: 26.0 / 255.0, blue: 53.0 / 255.0), // #171A35
+                            ],
+                            startPoint: .top,
+                            endPoint: .bottom
+                        ))
+                    ZStack {
+                        ForEach(HearsayMark.colors.indices, id: \.self) { index in
+                            Path(HearsayMark.quotePath(index, in: square))
+                                .fill(HearsayMark.colors[index])
+                                .offset(y: -lift(index, time: time) * side)
+                        }
                     }
+                    .frame(width: markSide, height: markSide)
                 }
-                .frame(width: width, height: height)
+                .frame(width: side, height: side)
+                .frame(width: geo.size.width, height: geo.size.height)
             }
         }
     }
 
-    private func barHeight(_ index: Int, time: Double, full: CGFloat) -> CGFloat {
-        let rest = restHeights[index] * full
-        guard isActive else { return rest }
-        // Each bar breathes ±20% around its own base length, so the logo keeps
-        // its shape while the bars pulse like a spectrum.
-        let speed = 3.2
-        let factor = 1.0 + 0.20 * sin(time * speed + phases[index % phases.count])
-        return min(full, rest * CGFloat(factor))
+    /// How far a mark is raised, as a share of the logo: one goes up while the other rests.
+    private func lift(_ index: Int, time: Double) -> CGFloat {
+        guard isActive else { return 0 }
+        let wave = sin(time * 3.2) * (index == 0 ? 1 : -1)
+        return CGFloat(max(0, wave)) * 0.07
     }
 }

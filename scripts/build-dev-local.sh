@@ -4,10 +4,14 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 derived_data_path="$repo_root/.build/DerivedData-Dev"
 install_dir="$HOME/Applications"
-installed_app="$install_dir/TypeWhisper-Dev.app"
-# The Debug configuration builds "TypeWhisper Dev.app" (PRODUCT_NAME "TypeWhisper Dev").
-dev_app_name="TypeWhisper Dev.app"
-dev_executable_name="TypeWhisper Dev"
+installed_app="$install_dir/Hearsay.app"
+# The Debug configuration builds "Hearsay.app" (PRODUCT_NAME "Hearsay").
+dev_app_name="Hearsay.app"
+dev_executable_name="Hearsay"
+# Before the rename. The bundle ID is still the same, so only one of the two may stay installed.
+former_installed_app="$install_dir/TypeWhisper-Dev.app"
+former_app_name="TypeWhisper Dev.app"
+former_executable_name="TypeWhisper Dev"
 lsregister="/System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister"
 
 log() {
@@ -21,7 +25,7 @@ quit_running_typewhisper() {
     return
   fi
 
-  log "quitting running TypeWhisper-Dev before rebuilding"
+  log "quitting running Hearsay before rebuilding"
   osascript -e 'tell application id "com.typewhisper.mac.dev" to quit' >/dev/null 2>&1 || true
 
   for _ in {1..20}; do
@@ -50,26 +54,30 @@ quit_running_typewhisper() {
 
 running_dev_typewhisper_pids() {
   local pid args
-  # Debug builds are named "TypeWhisper Dev". Also match the former
-  # "TypeWhisper" executable so dev builds from before the rename still quit.
+  # Debug builds are named "Hearsay". Also match the former "TypeWhisper Dev" and
+  # "TypeWhisper" executables so dev builds from before the renames still quit.
   while IFS= read -r pid; do
     [[ -n "$pid" ]] || continue
     args="$(ps -p "$pid" -o args= 2>/dev/null || true)"
     case "$args" in
-      "$installed_app/Contents/MacOS/TypeWhisper"*)
+      "$installed_app/Contents/MacOS/$dev_executable_name"*|\
+      "$former_installed_app/Contents/MacOS/TypeWhisper"*)
         printf '%s\n' "$pid"
         ;;
       "$repo_root/.build/"*"/Build/Products/Debug/$dev_app_name/Contents/MacOS/$dev_executable_name"*|\
+      "$repo_root/.build/"*"/Build/Products/Debug/$former_app_name/Contents/MacOS/$former_executable_name"*|\
       "$repo_root/.build/"*"/Build/Products/Debug/TypeWhisper.app/Contents/MacOS/TypeWhisper"*)
         printf '%s\n' "$pid"
         ;;
       "$HOME/Library/Developer/Xcode/DerivedData/"*"/Build/Products/Debug/$dev_app_name/Contents/MacOS/$dev_executable_name"*|\
+      "$HOME/Library/Developer/Xcode/DerivedData/"*"/Build/Products/Debug/$former_app_name/Contents/MacOS/$former_executable_name"*|\
       "$HOME/Library/Developer/Xcode/DerivedData/"*"/Build/Products/Debug/TypeWhisper.app/Contents/MacOS/TypeWhisper"*)
         printf '%s\n' "$pid"
         ;;
     esac
   done < <(
     pgrep -x "$dev_executable_name" 2>/dev/null || true
+    pgrep -x "$former_executable_name" 2>/dev/null || true
     pgrep -x TypeWhisper 2>/dev/null || true
   )
 }
@@ -98,7 +106,7 @@ write_build_marker() {
   built_at="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
 
   {
-    printf 'app=TypeWhisper-Dev\n'
+    printf 'app=Hearsay\n'
     printf 'repo=%s\n' "$repo_root"
     printf 'branch=%s\n' "${branch:-unknown}"
     printf 'commit=%s\n' "${commit:-unknown}"
@@ -119,7 +127,7 @@ trash_stale_dev_apps() {
       [[ "$app_path" != "$keep_app" ]] || continue
       trash_if_present "$app_path"
       log "trashed stale app: $app_path"
-    done < <(find "$root" \( -path "*/Build/Products/Debug/$dev_app_name" -o -path '*/Build/Products/Debug/TypeWhisper.app' \) -type d -prune -print0 2>/dev/null)
+    done < <(find "$root" \( -path "*/Build/Products/Debug/$dev_app_name" -o -path "*/Build/Products/Debug/$former_app_name" -o -path '*/Build/Products/Debug/TypeWhisper.app' \) -type d -prune -print0 2>/dev/null)
   done
 }
 
@@ -147,6 +155,7 @@ fi
 
 mkdir -p "$install_dir"
 trash_if_present "$installed_app"
+trash_if_present "$former_installed_app"
 ditto "$app_path" "$installed_app"
 write_build_marker "$installed_app"
 xattr -cr "$installed_app" >/dev/null 2>&1 || true

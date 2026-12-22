@@ -37,4 +37,7 @@ python3 scripts/check_localization_completeness.py
 log "checking Spanish and Russian for localizedAppText calls"
 python3 scripts/check_localized_app_text.py
 
+log "checking that the string catalog shows this fork's name"
+python3 scripts/apply_fork_branding.py --check
+
 log "checks complete"

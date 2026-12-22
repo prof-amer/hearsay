@@ -2289,17 +2289,15 @@ final class FloatingIndicatorPanelHostingTests: XCTestCase {
 }
 
 final class MenuBarLogoMarkImageTests: XCTestCase {
-    func testBarLayoutFitsWithinMenuBarSlotWithVisibleGaps() {
-        let rects = MenuBarLogoMarkImage.barRects(in: CGRect(x: 0, y: 0, width: 18, height: 18))
+    func testMarksFitWithinMenuBarSlotWithVisibleGap() {
+        let slot = CGRect(origin: .zero, size: MenuBarLogoMarkImage.size)
+        let bounds = MenuBarLogoMarkImage.quotePaths(in: slot).map(\.boundingBoxOfPath)
 
-        XCTAssertEqual(rects.count, 5)
-        XCTAssertGreaterThanOrEqual(rects[0].minX, 0)
-        XCTAssertLessThanOrEqual(rects[4].maxX, 18)
-        XCTAssertGreaterThan(rects[2].height, rects[0].height)
-
-        for index in 1..<rects.count {
-            XCTAssertGreaterThanOrEqual(rects[index].minX - rects[index - 1].maxX, 1)
+        XCTAssertEqual(bounds.count, 2)
+        for mark in bounds {
+            XCTAssertTrue(slot.contains(mark))
         }
+        XCTAssertGreaterThanOrEqual(bounds[1].minX - bounds[0].maxX, 1)
     }
 
     func testIdleImageIsTemplateAndRecordingImageIsOriginalRedArtwork() {
@@ -2335,18 +2333,22 @@ final class MenuBarLogoMarkImageTests: XCTestCase {
 
     /// Compares only the alpha channel, so the result does not depend on color:
     /// the recording icon must have a different silhouette, not just a red tint.
-    func testRecordingIconFillsTheAreaAroundTheBarsSoItsShapeChanges() throws {
+    func testRecordingIconFillsTheAreaAroundTheMarksSoItsShapeChanges() throws {
         let slot = CGRect(origin: .zero, size: MenuBarLogoMarkImage.size)
-        // The gaps between the idle bars and the margin around them, kept inside
-        // the badge's rounded corners and clear of anti-aliased bar edges.
-        let barArea = MenuBarLogoMarkImage.barRects(in: slot).map { $0.insetBy(dx: -0.5, dy: -0.5) }
+        // The gap between the idle marks and the margin around them, kept inside
+        // the badge's rounded corners and clear of anti-aliased mark edges.
+        let marks = MenuBarLogoMarkImage.quotePaths(in: slot)
+        let markEdges = marks.map {
+            $0.copy(strokingWithWidth: 1.5, lineCap: .round, lineJoin: .round, miterLimit: 1)
+        }
         let badgeInterior = NSBezierPath(
             roundedRect: MenuBarLogoMarkImage.recordingBadgeRect(in: slot).insetBy(dx: 1, dy: 1),
             xRadius: 3,
             yRadius: 3
         )
-        let isAroundTheBars: (CGPoint) -> Bool = { point in
-            badgeInterior.contains(point) && !barArea.contains { $0.contains(point) }
+        let isAroundTheMarks: (CGPoint) -> Bool = { point in
+            let drawn = CGPoint(x: point.x, y: slot.height - point.y)
+            return badgeInterior.contains(point) && !(marks + markEdges).contains { $0.contains(drawn) }
         }
 
         for increaseContrast in [false, true] {
@@ -2355,11 +2357,11 @@ final class MenuBarLogoMarkImageTests: XCTestCase {
                 MenuBarLogoMarkImage.image(isRecordingActive: true, increaseContrast: increaseContrast)
             )
 
-            XCTAssertLessThan(idle.alphaCoverage(where: isAroundTheBars), 0.01, "Idle icon draws outside its bars")
+            XCTAssertLessThan(idle.alphaCoverage(where: isAroundTheMarks), 0.01, "Idle icon draws outside its marks")
             XCTAssertGreaterThan(
-                recording.alphaCoverage(where: isAroundTheBars),
+                recording.alphaCoverage(where: isAroundTheMarks),
                 0.99,
-                "Recording icon does not fill the area around the bars"
+                "Recording icon does not fill the area around the marks"
             )
             XCTAssertGreaterThan(
                 recording.alphaCoverage { _ in true },
@@ -2368,35 +2370,36 @@ final class MenuBarLogoMarkImageTests: XCTestCase {
         }
     }
 
-    /// The bars must stay visible inside the badge: white bars with at least the
+    /// The marks must stay visible inside the badge: white with at least the
     /// 3:1 contrast WCAG asks for graphics, and 4.5:1 with Increase Contrast.
-    func testRecordingBadgeKeepsTheBarsLegible() throws {
+    func testRecordingBadgeKeepsTheMarksLegible() throws {
         let slot = CGRect(origin: .zero, size: MenuBarLogoMarkImage.size)
         let badge = MenuBarLogoMarkImage.recordingBadgeRect(in: slot)
-        let bars = MenuBarLogoMarkImage.recordingBarRects(in: slot)
+        let marks = MenuBarLogoMarkImage.recordingQuotePaths(in: slot).map(\.boundingBoxOfPath)
 
-        XCTAssertEqual(bars.count, 5)
-        for bar in bars {
-            XCTAssertTrue(badge.insetBy(dx: 1, dy: 1).contains(bar))
+        XCTAssertEqual(marks.count, 2)
+        for mark in marks {
+            XCTAssertTrue(badge.insetBy(dx: 1, dy: 1).contains(mark))
         }
 
         for increaseContrast in [false, true] {
             let pixels = try Self.renderedPixels(
                 MenuBarLogoMarkImage.image(isRecordingActive: true, increaseContrast: increaseContrast)
             )
-            let middleBar = bars[2]
-            let barCenter = CGPoint(x: middleBar.midX, y: middleBar.midY)
-            let gapCenter = CGPoint(x: (bars[1].maxX + bars[2].minX) / 2, y: middleBar.midY)
+            // The round part of a mark is as high as the mark is wide and sits at its bottom.
+            let roundCenterY = slot.height - (marks[0].maxY - marks[0].width / 2)
+            let markCenter = CGPoint(x: marks[0].midX, y: roundCenterY)
+            let gapCenter = CGPoint(x: (marks[0].maxX + marks[1].minX) / 2, y: roundCenterY)
             let badgeMargin = CGPoint(x: badge.minX + 1, y: badge.midY)
 
-            XCTAssertEqual(pixels.alpha(at: barCenter), 1, accuracy: 0.01)
+            XCTAssertEqual(pixels.alpha(at: markCenter), 1, accuracy: 0.01)
             XCTAssertEqual(pixels.alpha(at: badgeMargin), 1, accuracy: 0.01)
-            XCTAssertGreaterThan(pixels.relativeLuminance(at: barCenter), 0.95)
+            XCTAssertGreaterThan(pixels.relativeLuminance(at: markCenter), 0.95)
 
-            let barContrast = (pixels.relativeLuminance(at: barCenter) + 0.05)
+            let contrast = (pixels.relativeLuminance(at: markCenter) + 0.05)
                 / (pixels.relativeLuminance(at: badgeMargin) + 0.05)
-            XCTAssertGreaterThanOrEqual(barContrast, increaseContrast ? 4.5 : 3, "Contrast \(barContrast)")
-            XCTAssertLessThan(pixels.relativeLuminance(at: gapCenter), pixels.relativeLuminance(at: barCenter))
+            XCTAssertGreaterThanOrEqual(contrast, increaseContrast ? 4.5 : 3, "Contrast \(contrast)")
+            XCTAssertLessThan(pixels.relativeLuminance(at: gapCenter), pixels.relativeLuminance(at: markCenter))
         }
     }
 

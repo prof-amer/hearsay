@@ -15,9 +15,9 @@ SCREENSHOT_APP_PATH = File.join(
   "Build",
   "Products",
   "Debug",
-  "TypeWhisper Dev.app"
+  "Hearsay.app"
 )
-SCREENSHOT_EXECUTABLE_PATH = File.join(SCREENSHOT_APP_PATH, "Contents", "MacOS", "TypeWhisper Dev")
+SCREENSHOT_EXECUTABLE_PATH = File.join(SCREENSHOT_APP_PATH, "Contents", "MacOS", "Hearsay")
 SCREENSHOT_BUNDLE_ID = "com.typewhisper.mac.screenshots"
 
 def screenshot_hardware_architecture

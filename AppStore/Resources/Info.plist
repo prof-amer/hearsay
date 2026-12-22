@@ -43,7 +43,7 @@
 			<key>NSMenuItem</key>
 			<dict>
 				<key>default</key>
-				<string>Transcribe with TypeWhisper</string>
+				<string>Transcribe with Hearsay</string>
 			</dict>
 			<key>NSMessage</key>
 			<string>transcribeFiles</string>
