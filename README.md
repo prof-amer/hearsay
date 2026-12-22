@@ -8,8 +8,9 @@ It is not affiliated with or endorsed by the TypeWhisper project. What differs:
 - The app has its own name and icon. It keeps the bundle ID and data folder of TypeWhisper's
   development build (`com.typewhisper.mac.dev`, `TypeWhisper-Dev`).
 
-Build and install it with `./scripts/build-dev-local.sh`. After merging upstream, run
-`./scripts/apply_fork_branding.py` so that new texts show the name Hearsay.
+Build and install it with `./scripts/build-dev-local.sh`. To update to TypeWhisper's newest
+stable release, run `./scripts/update-from-upstream.sh`; it merges, rebrands, builds, installs
+and pushes. `--check` only lists what is new, and `--main` takes unreleased changes too.
 
 The rest of this file is TypeWhisper's own README.
 
