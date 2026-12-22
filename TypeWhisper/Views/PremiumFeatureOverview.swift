@@ -169,8 +169,9 @@ struct PremiumFeatureAccessSnapshot: Equatable, Sendable {
     }
 
     func action(for feature: PremiumFeatureID) -> PremiumFeatureCardAction {
-        guard hasAnyPremiumAccess else { return .none }
-        guard requirement(for: feature) == .available else { return .manageAccess }
+        guard requirement(for: feature) == .available else {
+            return hasAnyPremiumAccess ? .manageAccess : .none
+        }
 
         switch feature {
         case .calendarMeeting:

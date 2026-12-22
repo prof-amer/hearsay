@@ -1106,8 +1106,8 @@ final class SpeakerTranscriptCoordinatorTests: XCTestCase {
         }
     }
 
-    func testSupporterStatusDoesNotUnlockSpeakerDetection() {
-        XCTAssertFalse(SpeakerWorkspacePremiumAccess.isGranted(hasCommercialLicense: false, hasPremiumEntitlement: false))
+    func testSpeakerDetectionNeedsNoLicenseOrAccount() {
+        XCTAssertTrue(SpeakerWorkspacePremiumAccess.isGranted(hasCommercialLicense: false, hasPremiumEntitlement: false))
         XCTAssertTrue(SpeakerWorkspacePremiumAccess.isGranted(hasCommercialLicense: true, hasPremiumEntitlement: false))
         XCTAssertTrue(SpeakerWorkspacePremiumAccess.isGranted(hasCommercialLicense: false, hasPremiumEntitlement: true))
     }

@@ -112,9 +112,10 @@ final class PremiumSettingsViewTests: XCTestCase {
 
     func testFeatureActionsOpenOnlyAvailableSettings() {
         let free = access()
-        for feature in PremiumFeatureID.allCases {
+        for feature in PremiumFeatureID.allCases where feature != .speakerWorkspace {
             XCTAssertEqual(free.action(for: feature), .none)
         }
+        XCTAssertEqual(free.action(for: .speakerWorkspace), .openSettings(.speakerWorkspace))
 
         let commercial = access(hasCommercialLicense: true)
         XCTAssertEqual(commercial.action(for: .calendarMeeting), .openSettings(.calendarMeeting))
@@ -164,14 +165,12 @@ final class PremiumSettingsViewTests: XCTestCase {
                             XCTAssertEqual(snapshot.action(for: .calendarMeeting), .none)
                             XCTAssertEqual(snapshot.action(for: .correctionLearning), .none)
                             XCTAssertEqual(snapshot.action(for: .cloudSync), .none)
-                            XCTAssertEqual(snapshot.action(for: .speakerWorkspace), .none)
-                            XCTAssertEqual(
-                                snapshot.requirement(for: .speakerWorkspace),
-                                .commercialOrPremiumAccount
-                            )
-                        } else {
-                            XCTAssertEqual(snapshot.requirement(for: .speakerWorkspace), .available)
                         }
+                        XCTAssertEqual(snapshot.requirement(for: .speakerWorkspace), .available)
+                        XCTAssertEqual(
+                            snapshot.action(for: .speakerWorkspace),
+                            .openSettings(.speakerWorkspace)
+                        )
                     }
                 }
             }

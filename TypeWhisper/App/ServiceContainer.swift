@@ -490,9 +490,13 @@ final class ServiceContainer: ObservableObject {
         // last write and both share one connection.
         let historySearchIndex = HistorySearchIndex()
         // Modules read the index only while the indexer may fill it.
-        let historySearchIndexIsEnabled: @MainActor () -> Bool = { [speakerCoordinator, managedPolicyService] in
+        let historySearchIndexIsEnabled: @MainActor () -> Bool = {
+            [licenseService, premiumAccountService, managedPolicyService] in
             UserDefaults.standard.bool(forKey: UserDefaultsKeys.historySearchIndexEnabled)
-                && speakerCoordinator.hasPremiumAccess
+                && AskHistoryPremiumAccess.isGranted(
+                    hasCommercialLicense: licenseService.hasCommercialLicense,
+                    hasPremiumEntitlement: premiumAccountService.hasPremiumEntitlement
+                )
                 && ManagedAskHistoryPolicy.allowsAskHistory(managedPolicyService.current)
         }
         let historySearchIndexer = HistorySearchIndexer(

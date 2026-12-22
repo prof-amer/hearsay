@@ -6,11 +6,12 @@ import os
 
 private let speakerLogger = Logger(subsystem: AppConstants.loggerSubsystem, category: "SpeakerTranscript")
 
-/// Access rule for speaker detection and the speaker workspace. Supporter
-/// status alone does not unlock it.
+/// Access rule for speaker detection and the speaker workspace. This fork
+/// grants it to everyone: detection runs on this Mac and needs no account.
+/// The signature matches upstream, so its call sites merge unchanged.
 enum SpeakerWorkspacePremiumAccess {
-    static func isGranted(hasCommercialLicense: Bool, hasPremiumEntitlement: Bool) -> Bool {
-        hasCommercialLicense || hasPremiumEntitlement
+    static func isGranted(hasCommercialLicense _: Bool, hasPremiumEntitlement _: Bool) -> Bool {
+        true
     }
 }
 
