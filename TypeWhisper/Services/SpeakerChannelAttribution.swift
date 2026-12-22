@@ -488,6 +488,31 @@ enum SpeakerChannelAttribution {
         return total > 0 && outside >= otherSpeechShare * total
     }
 
+    /// Share of all speech from which a speaker counts in `isMicrophoneShared`.
+    /// Less is a stray piece of someone else's voice.
+    static let minimumSharedMicrophoneShare = 0.1
+
+    /// Whether several people talk into the microphone, as in a meeting in one
+    /// room recorded with the system audio on as well. The microphone then
+    /// doesn't tell who is the user, and the voices alone tell people apart.
+    ///
+    /// Only when the system audio carried no speech, and at least two speakers
+    /// share the speech, all of them mostly on the microphone. A speaker the
+    /// microphone didn't carry is a remote voice, so the recording is a call.
+    static func isMicrophoneShared(
+        _ turns: [PluginSpeakerTurn],
+        ownSpeech: [ClosedRange<TimeInterval>],
+        othersSpeech: [ClosedRange<TimeInterval>]
+    ) -> Bool {
+        guard !ownSpeech.isEmpty, othersSpeech.isEmpty else { return false }
+        let (spoken, _) = microphoneTimes(turns, ownSpeech: ownSpeech)
+        let total = spoken.values.reduce(0, +)
+        guard total > 0 else { return false }
+        let speakers = Set(spoken.filter { $0.value >= minimumSharedMicrophoneShare * total }.keys)
+        return speakers.count >= 2
+            && speakers.isSubset(of: labelsMostlyOnMicrophone(turns, ownSpeech: ownSpeech))
+    }
+
     /// Diarizer turns with the user's own speech cut out of them and added
     /// as turns of `ownSpeakerLabel`.
     ///

@@ -860,6 +860,28 @@ final class SpeakerTranscriptCoordinatorTests: XCTestCase {
         XCTAssertEqual(history.record(withID: id)?.speakerNames?.displayName(for: "S2"), "Marco")
     }
 
+    /// Two people in one room, recorded with the system audio on but silent.
+    func testPeopleSharingTheMicrophoneStayApart() async throws {
+        provider.turns = [
+            PluginSpeakerTurn(speakerLabel: "x", start: 0, end: 1),
+            PluginSpeakerTurn(speakerLabel: "y", start: 1, end: 3),
+        ]
+        let coordinator = makeCoordinator()
+        var recording = input()
+        recording.ownSpeech = [0...3]
+
+        let addedID = await coordinator.addRecording(recording)
+        let id = try XCTUnwrap(addedID)
+        try await waitUntilIdle(coordinator)
+
+        let record = try XCTUnwrap(history.record(withID: id))
+        let transcript = try XCTUnwrap(record.speakerTranscript)
+        XCTAssertEqual(transcript.speakerIDs, ["S1", "S2"])
+        XCTAssertEqual(transcript.source.engine, "fake-diarizer")
+        XCTAssertNil(record.speakerNames?.displayName(for: "S1"))
+        XCTAssertNil(record.speakerNames?.displayName(for: "S2"))
+    }
+
     /// The others' speech is kept with the record, so a short reply the
     /// engine left out under the other person's sentence stays with them,
     /// also when speakers are detected again.
@@ -1835,6 +1857,31 @@ final class SpeakerChannelAttributionTests: XCTestCase {
             PluginSpeakerTurn(speakerLabel: SpeakerChannelAttribution.ownSpeakerLabel, start: 9.9, end: 12),
         ])
         XCTAssertEqual(SpeakerChannelAttribution.combining(turns, ownSpeech: []), turns)
+    }
+
+    /// Only a silent system audio and several voices on the microphone mean
+    /// people in one room. Everything else stays a call, or the user alone.
+    func testTheMicrophoneIsSharedOnlyByPeopleInOneRoom() {
+        func isShared(
+            _ turns: [(String, Double, Double)],
+            own: [ClosedRange<TimeInterval>],
+            others: [ClosedRange<TimeInterval>] = []
+        ) -> Bool {
+            SpeakerChannelAttribution.isMicrophoneShared(
+                turns.map { PluginSpeakerTurn(speakerLabel: $0.0, start: $0.1, end: $0.2) },
+                ownSpeech: own,
+                othersSpeech: others
+            )
+        }
+        let two = [("a", 0.0, 10.0), ("b", 10.0, 20.0)]
+
+        XCTAssertTrue(isShared(two, own: [0...9.8, 10.2...20]))
+        XCTAssertFalse(isShared(two, own: [0...20], others: [12...13]), "someone talks on the system audio")
+        XCTAssertFalse(isShared(two, own: [0...10]), "the second voice isn't on the microphone")
+        XCTAssertFalse(isShared([("a", 0, 20)], own: [0...20]), "the user alone")
+        XCTAssertFalse(isShared([("a", 0, 19), ("b", 19, 20)], own: [0...20]), "a stray piece is no second person")
+        XCTAssertFalse(isShared(two, own: []), "no microphone channel")
+        XCTAssertFalse(isShared([], own: [0...20]))
     }
 
     /// What the microphone missed of the user stays theirs instead of

@@ -704,15 +704,21 @@ final class SpeakerTranscriptCoordinator: ObservableObject {
                 granularity = .segment
             }
 
-            // With a microphone channel the user's own speech is taken from it.
-            let rawTurns = SpeakerChannelAttribution.combining(
+            // With a microphone channel the user's own speech is taken from it,
+            // unless several people talk into it.
+            let userSpeech = SpeakerChannelAttribution.isMicrophoneShared(
                 result.turns,
                 ownSpeech: ownSpeech,
+                othersSpeech: othersSpeech
+            ) ? [] : ownSpeech
+            let rawTurns = SpeakerChannelAttribution.combining(
+                result.turns,
+                ownSpeech: userSpeech,
                 othersSpeech: othersSpeech
             )
                 .map { SpeakerTurn(speakerID: $0.speakerLabel, start: $0.start, end: $0.end) }
             let numbering = SpeakerAlignment.speakerNumbering(rawTurns)
-            let engine = ownSpeech.isEmpty ? result.engine : result.engine + "+microphone-channel"
+            let engine = userSpeech.isEmpty ? result.engine : result.engine + "+microphone-channel"
             guard let transcript = SpeakerAlignment.transcript(
                 text: text,
                 timedText: timedText,

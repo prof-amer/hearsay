@@ -128,17 +128,24 @@ final class SpeakerWorkspaceModel: ObservableObject {
     /// user's speech; nil without a microphone channel. The user's short
     /// replies under the others' speech are left out first, as when the
     /// speakers were detected. Of several such speakers, the one with the
-    /// most of it.
+    /// most of it. Nil when several people talk into the microphone, as none
+    /// of them is known to be the user.
     static func microphoneSpeaker(
         of turns: [SpeakerTranscriptTurn],
         ownSpeech: [ClosedRange<TimeInterval>],
         othersSpeech: [ClosedRange<TimeInterval>] = []
     ) -> String? {
         guard !ownSpeech.isEmpty else { return nil }
+        let speakerTurns = turns.map { PluginSpeakerTurn(speakerLabel: $0.speakerID, start: $0.start, end: $0.end) }
+        guard !SpeakerChannelAttribution.isMicrophoneShared(
+            speakerTurns,
+            ownSpeech: ownSpeech,
+            othersSpeech: othersSpeech
+        ) else { return nil }
         let ownSpeech = SpeakerChannelAttribution.withoutBackchannels(
             ownSpeech.sorted { $0.lowerBound < $1.lowerBound },
             others: othersSpeech,
-            turns: turns.map { PluginSpeakerTurn(speakerLabel: $0.speakerID, start: $0.start, end: $0.end) }
+            turns: speakerTurns
         )
         var spoken: [String: TimeInterval] = [:]
         var onMicrophone: [String: TimeInterval] = [:]
