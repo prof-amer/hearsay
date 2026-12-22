@@ -3,13 +3,20 @@ set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 derived_data_path="$repo_root/.build/DerivedData-Dev"
-install_dir="$HOME/Applications"
+# macOS 27 hides the menu bar icon of an app outside /Applications whenever a tool such as
+# Hidden Bar hides icons, whatever that tool is set to. ~/Applications does not count.
+install_dir="/Applications"
+if [[ ! -w "$install_dir" ]]; then
+  install_dir="$HOME/Applications"
+  printf '[typewhisper-dev-build] /Applications is not writable, installing to %s; menu bar organizers may hide the icon\n' "$install_dir"
+fi
 installed_app="$install_dir/Hearsay.app"
 # The Debug configuration builds "Hearsay.app" (PRODUCT_NAME "Hearsay").
 dev_app_name="Hearsay.app"
 dev_executable_name="Hearsay"
 # Before the rename. The bundle ID is still the same, so only one of the two may stay installed.
-former_installed_app="$install_dir/TypeWhisper-Dev.app"
+former_installed_app="$HOME/Applications/TypeWhisper-Dev.app"
+home_installed_app="$HOME/Applications/Hearsay.app"
 former_app_name="TypeWhisper Dev.app"
 former_executable_name="TypeWhisper Dev"
 lsregister="/System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister"
@@ -61,6 +68,7 @@ running_dev_typewhisper_pids() {
     args="$(ps -p "$pid" -o args= 2>/dev/null || true)"
     case "$args" in
       "$installed_app/Contents/MacOS/$dev_executable_name"*|\
+      "$home_installed_app/Contents/MacOS/$dev_executable_name"*|\
       "$former_installed_app/Contents/MacOS/TypeWhisper"*)
         printf '%s\n' "$pid"
         ;;
@@ -156,6 +164,7 @@ fi
 mkdir -p "$install_dir"
 trash_if_present "$installed_app"
 trash_if_present "$former_installed_app"
+trash_if_present "$home_installed_app"
 ditto "$app_path" "$installed_app"
 write_build_marker "$installed_app"
 xattr -cr "$installed_app" >/dev/null 2>&1 || true

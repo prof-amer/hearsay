@@ -95,7 +95,7 @@ fi
 git commit --quiet -m "(chore) Merge $label from TypeWhisper"
 if $build; then
   git push --quiet origin main
-  log "updated to $label, installed and pushed; start it with: open ~/Applications/Hearsay.app"
+  log "updated to $label, installed and pushed; start it with: open -b com.typewhisper.mac.dev"
 else
   log "merged $label locally; build it with scripts/build-dev-local.sh, then git push"
 fi

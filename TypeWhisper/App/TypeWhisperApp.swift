@@ -1,6 +1,7 @@
 import SwiftUI
 import AVFoundation
 import Combine
+import CoreServices
 import Foundation
 import TypeWhisperPluginSDK
 #if !APPSTORE
@@ -1019,13 +1020,18 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
 
         let isNormalLaunch = Self.isNormalLaunch(notification)
+        // The launch event is only current until this method returns.
+        let isLoginItemLaunch = Self.isLoginItemLaunch(NSAppleEventManager.shared().currentAppleEvent)
         if !isNormalLaunch {
             WhatsNewCoordinator.shared?.suppressForCurrentLaunch()
         }
         // Allow launch URLs and Services to arrive first; recheck all priorities
         // at presentation time, not when scheduling the window.
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { [weak self] in
-            self?.presentInitialWindow(isNormalLaunch: isNormalLaunch)
+            self?.presentInitialWindow(
+                isNormalLaunch: isNormalLaunch,
+                isLoginItemLaunch: isLoginItemLaunch
+            )
         }
         #if DEBUG
         if ProcessInfo.processInfo.arguments.contains("--remote-link-open-pairing") {
@@ -1183,6 +1189,23 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             && notification.userInfo?[NSApplication.launchUserNotificationUserInfoKey] == nil
     }
 
+    /// Whether macOS started the app at login, not the user.
+    static func isLoginItemLaunch(_ event: NSAppleEventDescriptor?) -> Bool {
+        event?.eventID == kAEOpenApplication
+            && event?.paramDescriptor(forKeyword: keyAEPropData)?.enumCodeValue == keyAELaunchedAsLogInItem
+    }
+
+    /// Opening the app shows Settings, as opening it again does. Otherwise only the menu bar
+    /// icon appears, and nothing at all seems to happen where that icon is hidden.
+    static func opensSettingsAtLaunch(
+        presentation: InitialWindowPresentation,
+        isNormalLaunch: Bool,
+        isLoginItemLaunch: Bool,
+        isDictating: Bool
+    ) -> Bool {
+        presentation == .none && isNormalLaunch && !isLoginItemLaunch && !isDictating
+    }
+
     private func observeStartupActivity() {
         let container = ServiceContainer.shared
         guard let whatsNew = WhatsNewCoordinator.shared else { return }
@@ -1279,7 +1302,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
     #endif
 
-    private func presentInitialWindow(isNormalLaunch: Bool) {
+    private func presentInitialWindow(isNormalLaunch: Bool, isLoginItemLaunch: Bool) {
         guard let whatsNew = WhatsNewCoordinator.shared else { return }
         let suppressesOptionalPrompts = ManagedLaunchGate.suppressesOptionalPrompts
         if suppressesOptionalPrompts {
@@ -1304,7 +1327,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             case .settings:
                 openSettingsWindow()
             case .none:
-                break
+                if !hasVisibleManagedWindow, Self.opensSettingsAtLaunch(
+                    presentation: presentation,
+                    isNormalLaunch: isNormalLaunch,
+                    isLoginItemLaunch: isLoginItemLaunch,
+                    isDictating: ServiceContainer.shared.dictationViewModel.state != .idle
+                ) {
+                    openSettingsWindow()
+                }
             }
             // A restart started from Settings comes back to the same page.
             if let page = RelaunchSettingsPage.consume(), presentation != .setup {

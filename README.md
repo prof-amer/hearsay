@@ -6,11 +6,12 @@ It is not affiliated with or endorsed by the TypeWhisper project. What differs:
 - Speaker detection works without a Premium plan.
 - People sharing one microphone are told apart even with system audio on, as long as nobody
   talks on the system audio.
+- Opening the app shows its Settings window. Launch at Login still starts it in the background.
 - In-app updates are off, because the update feed serves official TypeWhisper builds.
 - The app has its own name and icon. It keeps the bundle ID and data folder of TypeWhisper's
   development build (`com.typewhisper.mac.dev`, `TypeWhisper-Dev`).
 
-Build and install it with `./scripts/build-dev-local.sh`. To update to TypeWhisper's newest
+Build it and install it in `/Applications` with `./scripts/build-dev-local.sh`. To update to TypeWhisper's newest
 stable release, run `./scripts/update-from-upstream.sh`; it merges, rebrands, builds, installs
 and pushes. `--check` only lists what is new, and `--main` takes unreleased changes too.
 
