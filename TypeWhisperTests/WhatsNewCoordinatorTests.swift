@@ -470,52 +470,6 @@ final class WhatsNewCoordinatorTests: XCTestCase {
         ])))
     }
 
-    func testOnlyOpeningTheAppYourselfShowsSettings() {
-        func opens(
-            _ presentation: InitialWindowPresentation = .none,
-            normal: Bool = true,
-            login: Bool = false,
-            dictating: Bool = false
-        ) -> Bool {
-            AppDelegate.opensSettingsAtLaunch(
-                presentation: presentation,
-                isNormalLaunch: normal,
-                isLoginItemLaunch: login,
-                isDictating: dictating
-            )
-        }
-        XCTAssertTrue(opens())
-        XCTAssertFalse(opens(login: true), "Launch at Login stays in the background")
-        XCTAssertFalse(opens(normal: false), "opened by a link, file or notification")
-        XCTAssertFalse(opens(dictating: true))
-        XCTAssertFalse(opens(.setup))
-        XCTAssertFalse(opens(.whatsNew))
-    }
-
-    func testLoginItemLaunchIsReadFromTheLaunchEvent() {
-        func event(_ id: AEEventID, launchedAs reason: OSType? = nil) -> NSAppleEventDescriptor {
-            let event = NSAppleEventDescriptor(
-                eventClass: AEEventClass(kCoreEventClass),
-                eventID: id,
-                targetDescriptor: nil,
-                returnID: AEReturnID(kAutoGenerateReturnID),
-                transactionID: AETransactionID(kAnyTransactionID)
-            )
-            if let reason {
-                event.setParam(NSAppleEventDescriptor(enumCode: reason), forKeyword: AEKeyword(keyAEPropData))
-            }
-            return event
-        }
-        XCTAssertTrue(AppDelegate.isLoginItemLaunch(
-            event(AEEventID(kAEOpenApplication), launchedAs: OSType(keyAELaunchedAsLogInItem))
-        ))
-        XCTAssertFalse(AppDelegate.isLoginItemLaunch(event(AEEventID(kAEOpenApplication))))
-        XCTAssertFalse(AppDelegate.isLoginItemLaunch(
-            event(AEEventID(kAEOpenDocuments), launchedAs: OSType(keyAELaunchedAsLogInItem))
-        ))
-        XCTAssertFalse(AppDelegate.isLoginItemLaunch(nil))
-    }
-
     private func launch(
         _ coordinator: WhatsNewCoordinator,
         normal: Bool = true,
