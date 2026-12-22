@@ -139,6 +139,36 @@ trash_stale_dev_apps() {
   done
 }
 
+# The certificate to sign with: $HEARSAY_SIGNING_IDENTITY, the first Apple Development
+# certificate, or "-" for an ad-hoc signature without one.
+signing_identity() {
+  local identity="${HEARSAY_SIGNING_IDENTITY:-}"
+  if [[ -z "$identity" ]]; then
+    identity="$(security find-identity -v -p codesigning 2>/dev/null \
+      | sed -n 's/^ *[0-9]*) \([0-9A-F]\{40\}\) "Apple Development.*/\1/p' | head -1 || true)"
+  fi
+  printf '%s' "${identity:--}"
+}
+
+# Xcode builds without signing, which leaves an incomplete signature that is not tied to the
+# bundle ID. macOS then does not start the app at login. With a certificate, macOS also takes
+# the next build for the same app, so its permissions stay.
+#
+# No entitlements and no hardened runtime, like the unsigned build: the entitlements for iCloud
+# and shared data need a provisioning profile, and macOS would not start the app without one.
+sign_app() {
+  local app="$1" identity
+  identity="$(signing_identity)"
+  if [[ "$identity" == "-" ]]; then
+    log "no Apple Development certificate found, signing ad hoc; macOS may ask for permissions again after each build"
+  else
+    log "signing with the Apple Development certificate"
+  fi
+  # Joined with &&, because Bash ignores `set -e` in a function called from an `if`.
+  codesign --force --deep --timestamp=none --sign "$identity" "$app" \
+    && codesign --verify --deep --strict "$app"
+}
+
 quit_running_typewhisper
 
 xcodebuild build \
@@ -161,13 +191,23 @@ if [[ -z "${app_path:-}" ]] || [[ ! -d "$app_path" ]]; then
   exit 1
 fi
 
+# Signed and checked before the installed app is touched, so a failure leaves that one in place.
+staging_dir="$(mktemp -d "$repo_root/.build/install.XXXXXX")"
+trap 'rm -rf "$staging_dir"' EXIT
+staged_app="$staging_dir/$dev_app_name"
+ditto "$app_path" "$staged_app"
+write_build_marker "$staged_app"
+xattr -cr "$staged_app" >/dev/null 2>&1 || true
+if ! sign_app "$staged_app"; then
+  log "error: signing failed, the installed app was not replaced"
+  exit 1
+fi
+
 mkdir -p "$install_dir"
 trash_if_present "$installed_app"
 trash_if_present "$former_installed_app"
 trash_if_present "$home_installed_app"
-ditto "$app_path" "$installed_app"
-write_build_marker "$installed_app"
-xattr -cr "$installed_app" >/dev/null 2>&1 || true
+ditto "$staged_app" "$installed_app"
 
 trash_stale_dev_apps "$installed_app"
 

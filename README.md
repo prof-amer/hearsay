@@ -14,6 +14,9 @@ Build it and install it in `/Applications` with `./scripts/build-dev-local.sh`. 
 stable release, run `./scripts/update-from-upstream.sh`; it merges, rebrands, builds, installs
 and pushes. `--check` only lists what is new, and `--main` takes unreleased changes too.
 
+The build is signed with your Apple Development certificate if you have one (Xcode > Settings >
+Accounts > Manage Certificates). Without one, macOS asks for permissions again after each build.
+
 The rest of this file is TypeWhisper's own README.
 
 # TypeWhisper for Mac
